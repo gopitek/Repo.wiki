@@ -1,0 +1,4087 @@
+
+DNW
+
+
+
+
+
+2012
+
+•Silverlight 5.1
+
+
+•HTML5 Canvas for gaming
+
+
+•Use HTML5 for good mobile experience
+
+
+•HTML5 Webstorage API - local storage and session storage
+
+
+•Cookie(4kb)
+
+
+•Windows Phone App - Develop using PhoneGap/Cordova
+
+
+•Free Dhtml scripts, Jquery plugins ,Javascript, CSS, CSS3, Html5 Library - http://www.htmldrive.net/
+
+
+•Microsoft Azure - https://azure.microsoft.com/en-us/
+
+
+•Github for windows
+
+
+•VS2012 RC
+
+
+•HTML5 - •New HTML elements •Geolocation •Document object model (DOM) storage •Semantic elements •HTML5 forms •CSS media queries https://docs.microsoft.com/en-us/archive/msdn-magazine/2012/may/web-dev-report-integrate-html5-into-existing-asp-net-web-forms-and-asp-net-mvc-applications
+
+
+•Modernizr is a lightweight, simple, open-source feature detection framework
+
+
+•CSS3 Effects, Transitions and Animations
+
+
+•SignalR
+
+
+•https://developer.microsoft.com/en-us/
+
+
+•Microsoft Declares the Future of ASP.NET is Web API
+
+
+•Microsoft Announces New Developer Certification Microsoft Certified Solution Developer (MCSD) is a rebuilt certification for the modern application marketplace
+
+
+•Knockout JS
+
+
+•ASP.NET MVC 4 RC
+
+
+•MVC 4 WEB API .NET 4.5
+
+
+•Nuget 2 released NuGet is a Visual Studio extension that makes it easy to install and update third-party libraries and tools in Visual Studio
+
+
+•Team Foundation Server as a Service Team Foundation Server as a Service. Accessible from anywhere, using existing and familiar tools. Get started quickly, with no infrastructure to manage. All languages and platforms welcome
+
+
+•MVC Areas Routing http://bubblogging.wordpress.com/2012/06/13/mvc-routing-areas/
+
+
+•Data Bind OData in Web Apps with Knockout.js
+
+
+•Web Deploy v3.0 Release Candidate - The Web Deployment Tool simplifies migration, management and deployment of IIS Web servers, Web applications and Web sites
+
+
+•Test-Driving ASP.NET MVC
+
+
+•Entity Framework 5 and Open Source
+
+
+•Web Config Transformation in .NET - In this article I am going to explain a new feature of .NET 4.0. It is Web.Config Transformtion. Just imagine that you have multiple environments that you deploy your application to. So you must keep separate config files for each environment.
+
+
+•Differences Between ASP.NET Web API and ASP.NET MVC – Routing
+
+
+•Rich JavaScript Applications – the Seven Frameworks The premise was to take the seven top JavaScript frameworks/libraries for single-page and rich JavaScript applications — Angular, Backbone, Batman, CanJS, Ember, Meteor, Knockout, Spine
+
+
+•Windows Server 2012 Is Coming
+
+
+•OAuth/OpenID Support for WebForms, MVC and WebPages
+
+
+•A History (API) Lesson
+
+
+•Visual Studio 2012 and .NET 4.5 now available!
+
+
+•Visual Studio 2012 and .NET Framework 4.5 is RELEASED – Here’s 5 minute videos to get you up to speed quick
+
+
+•EF5 Released We are very pleased to announce the release of Entity Framework 5. EF5 is available as the Entity Framework NuGet package and is also included in Visual Studio 2012
+
+
+•ASP.NET and node.js
+
+
+•Javascript error reporting within Visual Studio - Is it possible to have my Javascript typing and some coding errors reported in the Errors window in Visual Studio like I am used to with C#? Well JSHint makes it possible and Steven Sanderson explains how we can install and use this invaluable extension in VS2010 and VS2012.
+
+
+•https://weblog.west-wind.com/posts/2012/Aug/21/An-Introduction-to-ASPNET-Web-API
+
+
+•http://channel9.msdn.com/Series/Visual-Studio-2012-Premium-and-Ultimate-Overview/Visual-Stud
+
+
+•Easily-testing-user-interfaces-with-Coded-UI-tests
+
+
+•Plugging custom OAuth/OpenID providers
+
+
+•What is the easiest way to generate HTTP requests? - Some prefer Fiddler. But this is more for monitoring (plus you have to write the Header parameters on your own). Others prefer curl. Scott provides a very interesting and easy to use alternative (HTTPIE - IE does not stand for Internet Explorer :))
+
+
+•Do you really know what a REST service is? The ASP.NET WebAPI enables you to build REST services very easily. But do you know what really makes an XML/JSON service being RESTful and what's the difference? Kellabyte's blog clarifies that for us.
+
+
+•WebMatrix is a lightweight web development tool that lets you quickly install and publish popular open source applications or built-in templates. It bundles a web server, database engines, top programming languages and publishing capabilities into one tool - whether you use ASP.NET, PHP, Node.js or HTML5
+
+
+•ASP.NET Frameworks and Raw Throughput Performance
+
+
+•Build your own QR Code reader
+
+
+•Great Free Courses on Building HTML5 apps using ASP.NET Web API, Knockout.js and jQuery
+
+
+•TFS 2012 Power Tools are now available
+
+
+•Yet another DB? IndexedDB IndexedDB is a database that can be used "client-side" with JavaScript code
+
+
+•Continuous Deployment with Windows Azure Web Sites
+
+
+•Anders Hejlsberg: Introducing TypeScript - TypeScript is a programming language that makes it easier to write cross-platform, application scale, JavaScript that runs in any browser or in any host.
+
+
+•TypeScript: JavaScript Development at Application Scale
+
+
+•Rich JavaScript Applications – the Seven Frameworks/Libraries: AngularJS, Backbone, Batman, CanJS, Ember, Meteor, Knockout, Spine
+
+
+•Knockout 2.2.0 released
+
+
+•Easy Asynchrony with C#: No More Callbacks!
+
+
+•Deep dive into WinJS
+
+
+•Pain-Free Data Access in JavaScript–Yes, JavaScript
+
+
+•Understand Lambda Expressions in 3 minutes
+
+
+
+
+
+
+2013
+
+•TypeScript: Making .NET Developers Comfortable with JavaScript
+
+
+•Sublime Text 2 Tips and Tricks Sublime Text 2 is one of the fastest and most incredible code editors to be released in a long time!
+
+
+•Making Websites Location Aware With HTML5 Geolocation
+
+
+•Bundling and minifying in ASP.NET MVC
+
+
+•Tools: Web Essentials 2012
+
+
+•Right-Click, Create Unit Tests
+
+
+•Microsoft Azure - Moving Your Applications to Microsoft Azure
+
+
+•Migrating ASP.NET Web Forms to the MVC Pattern with the ASP.NET Web API
+
+
+•JSON Debugger visualizer in Visual Studio 2012
+
+
+•Making $30,000 a month on Windows 8 apps
+
+
+•A Web Developer’s Site Launch Checklist (Including Portable Formats)
+
+
+•Quick tip: How to Make Ninject work with ASP.NET Web API - Dependency Injection is something which comes along with almost every new project we are building nowadays
+
+
+•Jeet is a lightweight, responsive framework which gets away from presentational classes, instead focusing on markup, style and semantics.
+
+
+•http://todomvc.com/
+
+
+•15 Useful Websites For Testing Code Snippets - Codepad, jsFiddle, LineWeave, Dabblet, Google code Playground, Practicode, jsdo.it, CSSDesk, TinkerBin, Snippet.io, Rendurr, Pastebin.me, Snippely, WebPaws
+
+
+•SignalR: Building real time web applications SignalR offers a simple and clean API to write real time web applications where the server needs to continuously push data to clients. Common applications are chat, news feed, notifications, multiplayer games
+
+
+•Brew 1.0 has arrived! - Brew is an open source library of interface components for ASP.NET which utilizes jQuery and jQuery UI. If Brew looks familiar, that's for good reason. Brew is a heavily refactored fork of the Juice UI project
+
+
+•BACKBONE 1.0 Backbone has come a long way since its initial release as a small extraction of the JavaScript Model/View layer of an open-source web application(funnily enough, exactly 888 days ago).
+
+
+•Free eBook: Better Unit Testing with Microsoft Fakes guide We are pleased to announce v1 of the Better Unit Testing with Microsoft Fakes guide, under Visual Studio Test Tooling Guidance, which allows you to get familiar with the Microsoft Fakes framework, to be in a position to promote, position and use it effectively.
+
+
+•Chrome Extensions for knockoutjs The source code for the chrome dev tools extension that allows you to easily debug knockout js apps
+
+
+•Getting Started Managing Client-Side Data with the Breeze JavaScript Library
+
+
+•DevTools Extensions For Web App Developers
+
+
+•WebAPI: Getting Headers, QueryString and Cookie Values
+
+
+•JSDB is a collection of the best javascript libraries
+
+
+•Using Entity Framework Code First with Stored Procedures that have Output Parameters
+
+
+•MongoDB with C#: Deep Dive
+
+
+•Great news for web developers! WebMatrix 3 is here. WebMatrix 3 is the newest version of WebMatrix, which is an amazing web-development tool bundle. In the bundle are a Web server, database engines, various programming languages and more. Advised for developers using ASP.Net, PHP, Node.js and/or HTML5.
+
+
+•Knockoutjs with Asp.net MVC4
+
+
+•Concurrency Control of WCF Service with Entity Framework
+
+
+•Implementing a finite-state machine using async/await
+
+
+•Dynamically evaluated SQL LINQ queries
+
+
+•Entity Framework 5.0 uses the so-called “auto-compiled” queries feature which compiles (read “translates”) the Entity SQL or LINQ to Entities expression tree in a pure SQL...
+
+
+•Common Techniques in Responsive Web Design
+
+
+•Dotnet IL Editor (DILE) lets you disassemble and debug .NET code. • dotPeek lets you decompile and browse the results. • ILSpy is an open source assembly browser and decompiler.
+
+
+•Reflection optimization techniques
+
+
+•WebSockets for Faster, More Scalable Ajax Applications If you want to call a service you can—but the service can't call you back. WebSockets offers the potential for real, two way communications -- and it's as simple as calling a Web Service
+
+
+•Introducing GitHub For Windows
+
+
+•Create Object Clones Through the Prototype Pattern in .NET
+
+
+•EF6 Beta 1 Available
+
+
+•Create a Flexible Security System for the ASP.NET Platform in the .NET Framework 4.5 Sometimes you need more than roles to effectively manage authorizing user requests. You can do that without moving to claims-based security in the Microsoft .NET Framework 4.5 by creating your own user object
+
+
+•LINQ for JavaScript – CodeProject Language Integrated Query (LINQ) is a Microsoft .NET Framework component that extends the language by the addition of query expressions, which are akin to SQL statements, and can be used to conveniently extract and process data from arrays. JavaScript built-in API since ECMAScript 5th Edition comes with a very limited set of iteration methods: forEach, every, some, filter, map, reduce and reduceRight
+
+
+•Visual Studio 2013 - Today, Microsoft announced Visual Studio 2013, the next release of is integrated developer tools solution for building modern applications for devices, the cloud and on the client. Visual Studio 2013 Preview software will be released at Build 2013.
+
+
+•See the Intermediate Language for C# Code - Sil is an addin for Visual Studio that let's you quickly disassemble and inspect code. How does it work
+
+
+•Getting Started with Microsoft Big Data, Hive & HDInsight Jump Start
+
+
+•The Facade Pattern in .NET
+
+
+•What’s New in ASP.NET and Visual Studio 2013 - It keeps getting better. Join Hanselman for an update on all the webby goodness coming in the next version of Visual Studio. We’ve got a new ASP.NET dialog, amazing CSS3 support, new scaffolding engine and an amazing new surprise code-named “Artery.” We’ll cover ASP.NET MVC 5, Web API 2, Web Forms, SignalR 2, and also learn about OWIN, ASP.NET identity improvements and much more!
+
+
+•Using HTML 5 SessionState to save rendered Page Content
+
+
+•MiniProfiler presents itself as a “simple but effective mini-profiler for .NET and Ruby”, and indeed it is! Let’s forget about the Ruby part, which I don’t know: it offers an interesting, non-intrusive approach to getting simple performance measures for the execution of ASP.NET MVC action methods and, what interests me more, database calls, such as those produced by EF. Its pluggable nature, however, can potentially lend itself to other uses – more on this on a future post.
+
+
+•The Chain of Responsibility Pattern in .NET
+
+
+•Code Snippets
+
+
+•Asynchronous Debugging in Visual Studio 2013
+
+
+•Dynamically Create ASP Form from SQL Stored Procedure
+
+
+•Configuring ASP.NET MVC 5 Login Options - ASP.NET MVC 5 added some great new features. One is brand new security feature (Microsoft.AspNet.Identity) which is based on Open Web Interface for .NET(OWIN) middleware. Means we can easily use OWIN security features(Claims and Login with Facebook, Google, Microsoft, Twitter, etc.) in ASP.NET as well as in other OWIN based hosts
+
+
+•Async Actions in ASP.NET MVC 4
+
+
+•Microsoft Unity in ASP.NET MVC - One way for decoupling classes is using Unity.
+
+
+•Asp.Net 4.5 features
+
+
+•Writing a simple implementation of dependency injection in MVC 4 Web API
+
+
+•Dependency Injection with Unity
+
+
+•Send Push Notifications from an OData Service using Windows Azure Notification Hubs
+
+
+•Service Based Membership Providers for ASP.NET
+
+
+•What’s new in T4 for Visual Studio 2013
+
+
+•Handling SOAP Exception in WCF Based Applications
+
+
+•Claims-Based Authentication and Authorization
+
+
+•.NET Asynchronous Patterns
+
+
+•Interesting Javascript Libraries- Easily intercept and modify XHR request and response => -https://github.com/jpillora/xhook Use to generate documents on the fly (tickets, reports, etc.). Works in IE6+, Firefox 3+, Chrome, Safari 3+, and Opera. => http://parall.ax/products/jspdf A javascript library for multi-touch gestures. => http://eightmedia.github.io/hammer.js/ Organize and simplify your analytics event trapping related code. => http://freshcod.es/antycs/ Flipping HTML elements to show a loading indicator easily. => http://pazguille.github.io/flipload/
+
+
+•Understanding Your Language Choices for Developing Modern Apps
+
+
+•Windows Azure: New Distributed, Dedicated, High Performance Cache Service + More Cool Improvements
+
+
+•Web Deploy PowerShell – the deploy module
+
+
+•Visual Studio 2013 & TFS 2013 RC is available
+
+
+•Debugging and Tuning Web Sites and Apps with F12 Developer Tools in IE11
+
+
+•HTML5 & CSS3 Fundamentals: Development for Absolute Beginners
+
+
+•What’s New in Entity Framework 6.0 RC1
+
+
+•Visual Studio 2013 RC for Web Developers – One ASP.NET, Browser Link, and our Direction
+
+
+•Delivering push notifications to millions of devices with Windows Azure Notification Hubs
+
+
+•Developing, Architecting and Testing Web Applications with MVC 5, Web API 2, KnockoutJS, Ninject and NUnit
+
+
+•TFS 2013 Power Tools are available
+
+
+•Improved Transactions in Entity Framework 6
+
+
+•New Filter Overrides feature in ASP.NET MVC 5 and ASP.NET Web API 2
+
+
+•EF Code First Mapping Between Types & Tables
+
+
+•Looking into Fluent API in an ASP.Net MVC 4.0 Code First application
+
+
+•Using WCF Data Services 5.6.0 with Entity Framework 6+
+
+
+•C#: Query Excel and .CSV Files Using LinqToExcel
+
+
+•Memento Pattern
+
+
+•Introduction to Developing Mobile Web Applications in ASP.NET MVC 4
+
+
+•How to Create a Cloud Service With Windows Azure
+
+
+•EF Power Tools Beta 4 Available
+
+
+•AngularJS on top of ASP.NET: Moving the MVC framework out to the browser
+
+
+•C# Read/Write another Process” Memory
+
+
+•throw vs. throw(ex) best practice and difference – c#
+
+
+•Learning AngularJS by Example – The Customer Manager Application
+
+
+•Best Practices for Designing a Pragmatic RESTful API
+
+
+•Avoiding and fixing unexpected memory issues in .NET applications
+
+
+•MVC using Web API and JQuery to GET or POST Data
+
+
+•Team Explorer Everywhere 2013 is Available
+
+
+•Single-Page Applications: Build Modern, Responsive Web Apps with ASP.NET
+
+
+•Windows Azure: Import/Export Hard Drives, VM ACLs, Web Sockets, Remote Debugging, Continuous Delivery, New Relic, Billing Alerts and More
+
+
+•New Features in ASP.NET Web API 2 – Part I
+
+
+•How to write to and read from Windows Azure tables within Web Applications
+
+
+•Introduction to WebSockets on Windows Azure Web Sites
+
+
+•Visual Studio 2013 Launch: Announcing Visual Studio Online - Today, I’m very excited to launch Visual Studio 2013 and .NET 4.5.1. I am also thrilled to announce Visual Studio Online, a collection of developer services that runs on Windows Azure and extends the development experience in the cloud
+
+
+•Build Office 365 Cloud Business Apps with Visual Studio 2013
+
+
+•Azure Web Site now supports WebSockets Let's try it with a sample SignalR application
+
+
+•Microsoft Enterprise Library Goes Full Open Source
+
+
+•Discover great technical content on Curah!
+
+
+•EF6.0.2 Beta 1 Available on NuGet
+
+
+•Release Candidates for ASP.NET MVC 5.1, Web API 2.1 and Web Page 3.1.
+
+
+•Static Code Analysis in Visual Studio 2013: What’s New
+
+
+•Bootstrap 3: What’s It All About?
+
+
+•Cross-Browser, Coded UI Testing with Visual Studio 2013
+
+
+•.NET Fiddle .NET Fiddle: Simple, online .NET code testing
+
+
+•Scott Hanselman’s 2014 Ultimate Developer and Power Users Tool List for Windows
+
+
+•Code Optimization Tools in Visual Studio 2013 - •CodeLens for heads up display about code and data related to it •CodeMap to view code and relations between parts of the code graphically •Unit Testing for checking the functional correctness of code •Code Coverage that provides the data about how many lines of code are tested •Code Analysis that ensures the consistency of code against organizational policies and industry best practices •Code Metrics computes the maintainability index of the code that you write
+
+
+
+
+
+
+2014
+
+•Getting started with Application Insights for Visual Studio Online
+
+
+•ASP.NET Web API: Build RESTful web applications and services on the .NET framework
+
+
+•HTML5 Threading with Web Workers and Data Storage with IndexedDB
+
+
+•An Introduction to Windows Azure Service Bus Brokered Messaging
+
+
+•Head First Design Patterns – Part 1: Observer Pattern
+
+
+•Improve Logging using C# 5.0 Caller Info Attributes
+
+
+•Testing C#.Net Async Code
+
+
+•Introducing Windows Azure WebJobs
+
+
+•Auto History Extension in Visual Studio 2013
+
+
+•Getting Exact Location of Exception in C# Code
+
+
+•Introduction to Promises in JS
+
+
+•Microsoft.Diagnostics.Tracing.EventSource is now stable
+
+
+•JSON Debugger Added to Visual Studio 2013, Update 2
+
+
+•The Windows Azure Service Bus and the Internet of Things
+
+
+•Unit Testing with Microsoft Fakes
+
+
+•Explore the Microsoft .NET Framework 4.5.1
+
+
+•The CMS ecosystem and Microsoft CMS is extremely important strategically for any web company. About 35% of web sites use a CMS, and the top ones are all PHP (WordPress on its own is more than 20% of all web sites). In other words, if you care about the market share of your web platform, you need a good CMS running on it.
+
+
+•Working with Stored Procedures in Entity Framework
+
+
+•ASP.NET MVC bundles internals
+
+
+•Learn MVC (Model View Controller) step by step in 7 days – Day 1
+
+
+•JavaScript – The Right Way
+
+
+•Need help cleaning up your code? CodeMaid to the rescue!
+
+
+•SocialGoal – ASP.NET MVC 5, EF 6 Code First, AutoMapper, Autofac, TDD and DDD Sample Site Today's Web Wednesday project from Shiju Varghese and team is one that brings together a pretty darn big number of different technologies together into a pretty complete "Social" sample reference site. Here's a list of just some of that tech; •ASP.NET MVC 5 •EF 6 Code First •AutoMapper •Autofac •Twitter Bootstrap •NUnit •Moq
+
+
+•5 Things That Don’t Have to Be Hard in Single Page Applications
+
+
+•A .NET Developer Primer for Single-Page Applications
+
+
+•How to Implement a Service Architecture on Windows Azure using WCF, WPF, and Unit Testing
+
+
+•Getting started with ASP.NET Web API 2.2 for OData v4.0
+
+
+•OOP In JavaScript: What You NEED to Know
+
+
+•Load-Test Your Applications from the Cloud
+
+
+•WinJS, now on Github
+
+
+•Mono and Roslyn
+
+
+•Prism 5.0 for WPF – April 2014
+
+
+•Azure Updates: Web Sites, VMs, Mobile Services, Notification Hubs, Storage, VNets, Scheduler, AutoScale and More
+
+
+•Use Code Maps to Understand Code Relationships
+
+
+•Introducing the Microsoft .NET Framework Repair Tool
+
+
+•Introducing ASP.NET vNext
+
+
+•EF7 – New Platforms, New Data Stores
+
+
+•A C# 6.0 Language Preview
+
+
+•Microsoft took the wraps off of the new ASP.NET server-side components in a package they’re calling ASP.NET vNext. Formerly, this was called Project K
+
+
+•Development and Testing in the Cloud with Azure
+
+
+•How To Refactor for Dependency Injection
+
+
+•Topshelf and Katana: A Unified Web and Service Architecture
+
+
+•How To Simplify Asynchronous Programming with Await and Async
+
+
+•How to Spin up a VM
+
+
+•PhoneGap Developer
+
+
+•PhoneGap or Cordova, you know that it’s a powerful platform to bridge the ‘gap’ between mobile web applications and mobile devices. The way it works is by hosting an internal loop back server which provides services to the web app for access to things like: - Bluetooth - Push Notifications - Accelerometer
+
+
+•Dependency Injection in ASP.NET vNext
+
+
+•Python for C# Developers
+
+
+•Resolving AngularJS paths in a ASP.NET MVC SPA and IIS
+
+
+•USING WILDCARD SSL CERTIFICATES ON IIS 7
+
+
+•AUTHENTICATING AN ASP.NET MVC 5 APPLICATION WITH MICROSOFT AZURE ACTIVE DIRECTORY
+
+
+•IIS performance tip: Cache in on consistent casing
+
+
+•JSON and Microsoft technologies In this article we will understand the concept of JSON and then do some labs and learn how JavaScript communicate with different Microsoft technologies (like Asp.Net MVC, WCF, Web API and Asp.net Web Forms) with the help of JSON
+
+
+•Test-Driven Development with Entity Framework 6
+
+
+•Resolving Dependencies in ASP.NET MVC 5 with StructureMap
+
+
+•.NET Compiler Platform («Roslyn») for the Rest of Us
+
+
+•Mobile device testing with Visual Studio, Team Foundation Server and Perfecto Mobile MobileCloud platform
+
+
+•Caching: the Good, the Bad and the Hype
+
+
+•Creating Cool WPF Charts using the ModernUI Chart Library and WebAPI
+
+
+•Scaling Your Web Application with Azure Web Sites
+
+
+•Building a Node.js and MongoDB Web Service
+
+
+•Implement secure ASP.NET MVC applications
+
+
+•Using AngularJs, ASP.NET MVC, Web API and EntityFramework to build NLayered Single Page Web Applications
+
+
+•Leverage output caching with IIS7.X and IIS8.X
+
+
+•Azure: Virtual Machine, Machine Learning, IoT Event Ingestion, Mobile, SQL, Redis, SDK Improvements
+
+
+•Resumable.js IIS and ASP.NET have upload limitations in file sizes. To overcome issues raised by big file uploads checkout resumable.js
+
+
+•Asynchronous Programming in Web API /ASP.NET MVC
+
+
+•Building Responsive UI with Bootstrap
+
+
+•Command line scaffolding for ASP.NET vNext
+
+
+•Using FiddlerCore to capture HTTP Requests with .NET
+
+
+•DocumentDB – NoSQL Database As A Service On Azure
+
+
+•How to run Background Tasks in ASP.NET
+
+
+•Creating Custom HTTPClient Handlers
+
+
+•I'll show you how to develop a Single-Page Web Application (SPA) from ground to up using the following tools: •ASP.NET MVC and ASP.NET Web API as web framework. •Angularjs as SPA framework. •EntityFramework as ORM (Object-Relational Mapping) framework •Castle Windsor as Dependency Injection framework. •Twitter Bootstrap as HTML/CSS framework. •Log4Net for logging, AutoMapper for object-to-object mapping. •And ASP.NET Boilerplate as startup template and application framework.
+
+
+•VanillaMasker It's a pure JavaScript mask input. Now you can use a simple and pure javascript lib to mask your input elements, without need to load jQuery or Zepto to do it
+
+
+•Lighting Up Real-Time Web Communications with SignalR
+
+
+•Understanding JavaScript Prototypes (And Creating Your Own «$» Library)
+
+
+•Enable HTTP Compression in IIS Express
+
+
+•HOW TO CENTRALISE IIS LOGS Logit has come up with a simple and effective way to centralise your IIS logs in one central location.
+
+
+•Getting started with ASP.Net Web API 2 using CodeFirst
+
+
+•A JavaScript Build System Shootout: Grunt vs. Gulp vs. NPM
+
+
+•Continuous Delivery in Minutes with Node.js, Grunt, Mocha and Git
+
+
+•Building Apps with node.js Jump Start
+
+
+•Working with Validators and Messages in AngularJS
+
+
+•Docker and Microsoft: Integrating Docker with Windows Server and Microsoft Azure
+
+
+•Microsoft to bring Docker to Windows Server
+
+
+•Microsoft Azure Websites WebJobs is now GA in the Microsoft Azure Platform
+
+
+•Microsoft Compiler Platform aka Roslyn
+
+
+•Improving your MVC Unit Tests with Interfaces, Dependency Injection, and Mocking
+
+
+•Enabling Websockets for Socket.io Node apps on Microsoft Azure
+
+
+•Memory Usage Tool while debugging in Visual Studio 2015
+
+
+•Single Page CRUD Application (SPA) using ASP.NET Web API, MVC and Angular.js
+
+
+•Specification pattern in C#
+
+
+•Visual Studio 2015 Features!
+
+
+•Implementing Adapter Pattern
+
+
+•Using the Mediator Pattern in .NET Framework
+
+
+•Introducing .NET Core
+
+
+•Gotcha: Entity Framework gets slow in long Iteration Loops
+
+
+
+
+
+
+
+DNW 
+
+
+
+
+
+2015
+
+•Cross-Platform Cloud Automation with JavaScript
+
+
+•Looking Ahead to Entity Framework 7
+
+
+•Write Cross-Platform Hybrid Apps in Visual Studio with Apache Cordova
+
+
+•ReSharper Tips for Quicker Code Delivery
+
+
+•ASP.NET MVC 5 – Handling Exceptions with some simpler ways
+
+
+•We’re moving(Roselyn) from Codeplex to GitHub!
+
+
+•Profile and debug your ASP.NET MVC app with Glimpse
+
+
+•Diagnostic Tools debugger window in Visual Studio 2015
+
+
+•ASP.NET: Understanding OWIN, Katana, and the Middleware Pipeline
+
+
+•Implementing Entity Framework with MVC
+
+
+•Understanding Azure website auto-scale magic
+
+
+•The Road to C# 7 Has Begun
+
+
+•Fun with ASP.NET 5, Linux & Docker
+
+
+•Adding Azure Active Directory and OWIN Code into an AngularJS/ASP.NET MVC Application to Handle User Authentication
+
+
+•.NET Core Open Source Update
+
+
+•Continuous Delivery on Windows Azure Websites using Visual Studio Online (VSO)
+
+
+•ASP.NET MVC Security through Validation
+
+
+•Why Developers Need to Understand Execution Plans
+
+
+•11 Things About JavaScript Functions that .NET Developers Should Know
+
+
+•Using ASP.NET 5, Angular.js and Entity Framework 7 Beta for building a Business Application
+
+
+•New ways to quickly create a Code Map
+
+
+•Introducing ASP.NET 5
+
+
+•Using Windows Azure Mobile Services in ASP.NET MVC
+
+
+•Data Science in the Cloud with Microsoft Azure Machine Learning and R
+
+
+•Creating unit test method stubs with «Create Unit Tests»
+
+
+•Collaboration Puts TypeScript Right in the Middle of AngularJS
+
+
+•Getting Started with TypeScript – Classes, Types and Interfaces
+
+
+•Machine Learning Powerful cloud-based predictive analytics Model your way Deploy in minutes Expand your reach
+
+
+•Role Based Security in ASP.NET MVC 5 Web Applications
+
+
+•C# Multithreading and Events
+
+
+•A Deep Dive into the ASP.NET 5 Runtime
+
+
+•TypeScript <3 Angular
+
+
+•Microsoft Open Sources MSBuild Build Engine
+
+
+•Fundamentals of Application Lifecycle Management - getting to production faster, creating quality software, and understanding the big picture, in this in-depth, demo-rich, and end-to-end look at application lifecycle management, including prioritization, commitment, implementation, deployment, testing, and (finally) release
+
+
+•Prepare Yourself For ASP.NET 5 – Part 2 (NuGet, Npm, Bower)
+
+
+•Visual Studio provides many tools like Static Code Analysis, Code Metrics, IntelliTrace, Code Profiler, Unit Testing mechanism, Code Map etc. that facilitates writing code the right way.
+
+
+•Getting interesting data into Azure Machine Learning (AzureML)
+
+
+•MEAN Stack Jump Start - Want to build scalable web apps quickly and easily? Check out the MEAN stack, a collection of technologies (MongoDB, Express, AngularJS, and Node.js) that fit well together to provide a solution that allows for a full-stack JavaScript implementation of web applications.
+
+
+•TypeC – A Simple .NET Dependency Injection / IoC Container TypeC is a simple .NET type container for resolving interfaces/abstract base classes to their concrete implementations. TypeC implements factory method for instantiating types. Only one container can exist in a given .NET AppDomain as it is a singleton implementation. Multiple concrete child types can be mapped to the same base class through namespace support
+
+
+•Node.js Tools 1.0 for Visual Studio
+
+
+•Developing Solutions with Azure DocumentDB
+
+
+•Testing an ASP.NET MVC Controller using NUnit
+
+
+•EF6 Code First Migrations for Multiple Models
+
+
+•Building Distributed Cloud Apps With Azure WebSites, WebJobs And Azure Service Bus Topic
+
+
+•NoSQL database service Azure DocumentDB now Generally Available
+
+
+•Speed Up Your Application with Stored Procedure and Temporary Tables
+
+
+•Securing ASP.NET MVC applications using Windows Azure Active Directory
+
+
+•Microsoft Edge is the browser for Windows 10
+
+
+•Announcing Visual Studio Code – Preview
+
+
+•Announcing the GitHub Extension for Visual Studio
+
+
+•Asynchronous Programming in ES6 Using Generators and Promises
+
+
+•End-to-End Testing in Modern Web Sites and Apps
+
+
+•Using TypeScript with Visual Studio Code on OSX
+
+
+•Publishing an ASP.NET 5 app to Docker on Linux with Visual Studio
+
+
+•Evolving ASP.NET Apps–Load Testing
+
+
+•How the New JSON Support Will Work in SQL Server 2016
+
+
+•Hello World: Windows 10 Available on July 29
+
+
+•Testing in Continuous Integration and Continuous Deployment Workflows
+
+
+•New Open Source Project: Windows Communication Foundation
+
+
+•Enabling CORS in ASP.NET Web API 2
+
+
+•Using Knockout.js Model Validation for ASP.NET MVC Models
+
+
+•WinJS 4.0 Released
+
+
+•Dependency Injection In ASP.NET 5 – One Step Deeper
+
+
+•Speed Up Stored Procedures with Table Valued Parameters
+
+
+•Differences Between MVC 3, MVC 4, MVC 5 and MVC 6
+
+
+•Big Data – MapReduce Without Hadoop Using the ASP.NET Pipeline
+
+
+•Resume Parser – An example of Design Patterns in practice
+
+
+•Designing IOT Solutions using Microsoft Azure: An Overview
+
+
+•Hello Visual Studio Code (with Node JS)
+
+
+•Entity Framework Profiler
+
+
+•ASP.NET 5: Jump Start to AngularJS with MVC 6 Web API
+
+
+•Microservices, or “How to spread the love”
+
+
+•React.js Introduction For People Who Know Just Enough jQuery To Get By
+
+
+•11 Code Profiling and Performance Tools for Visual Studio
+
+
+•Internet of Things (IoT), JavaScript and Azure – The Way Ahead
+
+
+•Visual Studio 2015 and .NET 4.6 Available for Download
+
+
+•Using Node.js with Visual Studio Code
+
+
+•Relational Databases vs. NoSQL Document Databases
+
+
+•Using ADFS with Azure for Single Sign-On in ASP.NET MVC
+
+
+•Structuring Views in ASP.NET MVC to Centralize Logic
+
+
+•Simplifying Single-Page Applications with ASP.NET MVC Partial Views
+
+
+•The future of Entity Framework (EF7)
+
+
+•Azure Mobile Services – Azure Mobile Services: A Great Back End for AngularJS
+
+
+•Using REST APIs of TFS and Visual Studio Online
+
+
+•SQL Generation Improvements in Entity Framework 7
+
+
+•Automatically Running A Grunt or Gulp Task When Loading a Visual Studio Project
+
+
+•Agile Project Management with Kanban (Developer Best Practices)
+
+
+•Building AngularJS application with TypeScript and Visual Studio Code
+
+
+•FAKE It Till You Make It
+
+
+•Test Load Balancer(TLB) Test Load Balancer(TLB) is a tool that can automatically partition tests into multiple subsets each one of which can be executed in parallel
+
+
+•Docker on Windows Server 2016
+
+
+•Code Contracts in C# Code Contracts API includes classes for static and runtime checks of code and allows you to define preconditions, postconditions, and invariants within a method
+
+
+•Gulp and Visual Studio: Getting SASSy
+
+
+•Multithreaded Debugging
+
+
+•C#6: Support for .NET Framework 2.0 to 4.5
+
+
+•Building Intelligence into your Apps with Azure Machine Learning with Corom Thompson
+
+
+•Building Cloud Apps with Microsoft Azure
+
+
+•Writing AngularJS 1.x with TypeScript
+
+
+•Build & Deploy Predictive Web Apps Using RStudio and Azure ML
+
+
+•Gulp and Visual Studio: concatenation and minification
+
+
+•Using Effort – Entity Framework Unit Testing Tool
+
+
+•Authorization Policies and Middleware in ASP.NET 5
+
+
+•IntelliTest for .NET – Test More with Less (effort)
+
+
+•Publishing a Nuget package to Nuget/Myget with VSO Build vNext
+
+
+•Introducing U-SQL – A Language that makes Big Data Processing Easy
+
+
+•ASP.NET MVC 6 Dependency Injection
+
+
+•ASP.NET 5 MVC 6 LOCALIZATION
+
+
+•Your First MVC 6 And EF 7 Application (Using Empty Project Template)
+
+
+•Performance Tests for Azure Web Apps
+
+
+•How to simulate a low bandwidth connection for testing web sites and applications
+
+
+•Profile Your CPU in the Debugger in Visual Studio 2015
+
+
+•Continuous Integration with Ionic Framework using Visual Studio Online – From Check In to Device
+
+
+•Writing and Using Custom Code in U-SQL – User-Defined Functions
+
+
+•Value Object Design Pattern in C#
+
+
+•Essential .NET – C# Exception Handling
+
+
+•Using Angular.js with Bower and Require.js in Visual Studio
+
+
+•Glimpse Part 1 – Easy Debugging ASP.NET MVC Application
+
+
+•Updates to Microsoft ASP.NET WebHooks Preview
+
+
+•Your First MVC 6 And EF 7 Application (Dependency Injection) 
+
+
+•Using SignalR to Create Mobile Applications
+
+
+•Scheduling Load Tests
+
+
+•ASP.NET 5 View Components
+
+
+•Automating Deployment on Azure Web Apps
+
+
+•The Easiest Way to Share Code: NuGet
+
+
+•Entity Framework EF 3.5 vs EF 4 vs EF 5 vs EF6
+
+
+•Announcing .NET Core and ASP.NET 5 RC
+
+
+•Announcing Visual Studio Code Beta
+
+
+•Scaling Across Platforms and Devices with Microsoft Azure and Visual Studio
+
+
+•Breakpoint Generator Extension
+
+
+•ASP.NET 5 MVC 6 API DOCUMENTATION USING SWASHBUCKLE SWAGGER
+
+
+•Migrate Existing ASP.NET Website to Azure Cloud Services
+
+
+•JSON support in SQL Server 2016
+
+
+•Arrow Functions in JavaScript
+
+
+•Installing the Unreal Engine in Visual Studio
+
+
+•Securing ASP.NET Web API using Token Based Authentication and using it in Angular.js application
+
+
+•Getting Started with .NET and Docker
+
+
+•Exploring the new .NET «dotnet» Command Line Interface (CLI)
+
+
+•
+
+
+
+
+
+
+
+2016
+
+•In-Memory Queue with Web API 2 and Websockets
+
+
+•Getting Started with Mean Stack
+
+
+•Using HTTP/2 with ARR and IIS 10
+
+
+•Introduction to Ember With a simple syntax and an emphasis on reuse and components, this JavaScript framework can make it very easy to create interactive page
+
+
+•Best practices for private config data and connection strings in configuration in ASP.NET and Azure
+
+
+•Calling VSTS APIs with C#
+
+
+•WallabyJS is a slick and powerful test runner for JavaScript in your IDE or Editor
+
+
+•How to Optimize Json.NET Serialization Performance
+
+
+•Deploying ASP.NET 5 website on IIS without using Visual Studio
+
+
+•ASP.NET 5 and Application Offline
+
+
+•ASP.NET 5 is dead – Introducing ASP.NET Core 1.0 and .NET Core 1.0
+
+
+•JSON Configuration in ASP.NET Core MVC
+
+
+•Pull Request Improvements in Visual Studio Team Services
+
+
+•DotNetApis
+
+
+•Feature.js Feature.js, a feature detection library in 1kb A Fast, simple and lightweight browser feature detection library written in plain JavaScript
+
+
+•Windows, Enterprise Mobility, Productivity and IoT
+
+
+•TypeScript – Understanding TypeScript
+
+
+•InMemory Caching in ASP.NET MVC 6
+
+
+•ASP.NET – Progressive Enhancement with ASP.NET and React
+
+
+•Using multipurpose Command Window to execute things faster in Visual Studio
+
+
+•Analyze CPU and Memory while Debugging
+
+
+•Create Simple, Reliable Asynchronous Apps with BlockingCollection
+
+
+•Angular.js Service and Factory
+
+
+•RESTful Web API Help Documentation using Swagger UI and Swashbuckle
+
+
+•Creating Type-Safe Structures (and Dictionaries) with Tuples
+
+
+•Weak events in .NET using Reactive Extensions (Rx)
+
+
+•Introduction to Dependency Injection and Inversion of Control
+
+
+•Node.js: From Zero to Bobble with Visual Studio Code
+
+
+•ASP.NET MVC User Role Base Menu Management Using WEB API And AngularJS
+
+
+•Integrating ASP.NET Core Configuration in MVC 4
+
+
+•Understanding CSRF, the video tutorial edition Cross site request forgery is one of those attacks which remains enormously effective yet is frequently misunderstood
+
+
+•Conditional Middleware in ASP.NET Core Middlewares in ASP.NET first introduced in OWIN/Katana and became very famous in short time
+
+
+•Essential .NET – Configuration in .NET Core Just prior to press time, Microsoft announced name changes to ASP.NET 5 and related stacks. ASP.NET 5 is now ASP.NET Core 1.0. Entity Framework (EF) 7 is now Entity Framework (EF) Core 1.0.
+
+
+•Microsoft SQL Server Developer Edition is now free
+
+
+•Angular 2 typescript configuration and debugging for Visual Studio 2015
+
+
+•Essential .NET – Logging with .NET Core
+
+
+•Entity Framework Code First Migrations
+
+
+•Previewing Salsa – the New JavaScript Language Service in Visual Studio «15»
+
+
+•Data Points – Handling the State of Disconnected Entities in EF
+
+
+•Getting started with map APIs and controls
+
+
+•Advanced ASP.NET Core Authorization with Barry Dorrans
+
+
+•List.js Tiny, invisible and simple, yet powerful and incredibly fast vanilla JavaScript that adds search, sort, filters and flexibility to plain HTML lists, tables, or anything
+
+
+•Docker for Windows Beta announced
+
+
+•Announcing the release of the Visual Studio Team Services extension for Visual Studio Code
+
+
+•Running Bash on Ubuntu on Windows!
+
+
+•Building strongly typed application configuration utility with Roslyn
+
+
+•How to host your own NuGet Server and Package Feed
+
+
+•Exploiting the ConcurrentDictionary in Asynchronous Applications
+
+
+•Free eBook C# 6.0: What’s New Quick Start Complete
+
+
+•ASP.NET – Writing Clean Code in ASP.NET Core with Dependency Injection
+
+
+•.NET Compiler Platform – Maximize your Model-View-ViewModel Experience with Roslyn
+
+
+•Getting Started with the HoloLens
+
+
+•Stress less and code more with development and test environments in the cloud
+
+
+•Introducing the IIS Administration API
+
+
+•.NET Core RC2 – Improvements, Schedule, and Roadmap
+
+
+•Continuous Deployment of Service Fabric Apps using VSTS (or TFS)
+
+
+•Introducing The NuGet Beta Channel
+
+
+•Simplify Code with the Visitor Pattern
+
+
+•A Lap Around R Tools for Visual Studio
+
+
+•Tooling to Facilitate Framework Migrations
+
+
+•Free ebook: Microsoft Azure Essentials Migrating SQL Server Databases to Azure
+
+
+•Install ASP.NET Core RC2 And Create «Hello ASP.NET Core» Application
+
+
+•ASP.NET MVC Model Binding with C# 6
+
+
+•IP Filtering in ASP.NET Web API
+
+
+•RavenDB 3.5 beta is out!
+
+
+•Converting an ASP.NET Core RC1 Project to RC2
+
+
+•Multiple URL performance testing support for Azure Web Applications
+
+
+•.NET Core – .NET Goes Cross-Platform with .NET Core
+
+
+•Making it easier to port to .NET Core
+
+
+•SAP on Azure
+
+
+•Announcing General Availability of Azure DevTest Labs
+
+
+•Front-end Hyperpolyglot
+
+
+•Reactive Framework – Scale Asynchronous Client-Server Links with Reactive
+
+
+•.NET Compiler Platform – Language-Agnostic Code Generation with Roslyn
+
+
+•Attribute Routing in ASP.NET MVC 5
+
+
+•Announcing MSTest Framework support for .NET Core RC2 / ASP.NET Core RC2
+
+
+•Microsoft Buys LinkedIn for $26.2 billion
+
+
+•ASP.NET – Use Custom Middleware to Detect and Fix 404s in ASP.NET Core Apps
+
+
+•Essential .NET – Dependency Injection with .NET Core
+
+
+•ASP.NET Core: Getting Started with AngularJS 2
+
+
+•Python & Django on Nano Server One of Nano Server’s core scenarios is to serve as a lightweight OS for born-in-the-cloud applications running in a VM or a container. Nano Server already supports .ASP.NET Core (aka ASP.NET 5) with IIS, node.js, and now, we’re happy to announce support for Python & Django.
+
+
+•Scripty, a C# T4 Alternative - code that writes code
+
+
+•Get SQL Server 2016 now
+
+
+•Quickly add a reference to a NuGet packages in Visual Studio 2015
+
+
+•Build your Android applications in Visual Studio using Gradle
+
+
+•A Real-World React.js Setup for ASP.NET Core and MVC5 Because I�d worked on a Single Page Application (SPA) some years ago that used Backbone, I quickly appreciated that React and its related libraries was aimed at tackling the problem of building and debugging complex views with lots of interactions
+
+
+•Routing ASP.NET/MVC ASP.NET routing enables you to use URLs that do not have to map to specific files in a Web site
+
+
+•ASP.NET CORE 1.0 EXCEPTION FILTERS AND RESOURCE FILTERS
+
+
+•OPEN SOURCE & CROSS-PLATFORM TOOL FOR SIMPLIFIED MONITORING Warden is packed with a lot of cool features. You can make use of the already existing watchers and integrations or even create your own quite easily. In addition to that, you can organize your monitoring workspace and get insights into the real time statistics and historical data via the Web Panel
+
+
+•Exploring .NET Core and ASP.NET Core
+
+
+•Application configuration in .NET Core
+
+
+•.NET Backward Compatibility
+
+
+•Data Binding – A Better Way to Implement Data Binding in .NET
+
+
+•Processing Data with ASP.NET MVC, JSX+React and TypeScript
+
+
+•Visual Studio Code vs WebStorm One of the most important tools for a programmer is an IDE. Sure, we can use a text editor (Notepad, Vim or Emacs to name a few), but realistically it is difficult to work on a modern project without the help provided by IDE: IntelliSense, support for build automation and test frameworks, debugger, version control tools and many more. In my current project frontend developers are using WebStorm form JetBrains
+
+
+•Creating load tests using HTTP archive
+
+
+•Introduction to Angular 2.0
+
+
+•Exploring dotnet new with .NET Core
+
+
+•AngularJS2 on ASP.Net Core using TypeScript Part 3 – Attribute Directives
+
+
+•YOUR FIRST .NET CORE WEB APPLICATION USING JUST THE COMMAND LINE
+
+
+•Create your first botframework bot in Azure!
+
+
+•Easy CRUD for Your Web API With Dapper
+
+
+•Getting started with F# on .NET Core
+
+
+•7 Ways to Look at the Values of Variables While Debugging in Visual Studio
+
+
+•Using dependency injection with view components
+
+
+•Using MVC 6 And AngularJS 2 With .NET Core
+
+
+•Immutability vs Encapsulation
+
+
+•Integration testing your ASP.NET Core middleware using TestServer
+
+
+•Node.js Tools 1.2 for Visual Studio 2015 released
+
+
+•ASP.NET Core – Write Apps with Visual Studio Code and Entity Framework
+
+
+•Traceability with Continuous Testing
+
+
+•DevOps – Applying DevOps to a Software Development Project - “DevOps is the union of people, process, and products to enable continuous delivery of value to our end users.”
+
+
+•Difference between Covariance and Contravariance in C# Generics
+
+
+•Using Microsoft Test Manager (MTM) with multiple Environments
+
+
+•Announcing NuGet 3.5 RC
+
+
+•Nuget: The path towards better documentation
+
+
+•Evolution of Microsoft Bot Framework
+
+
+•Polymer, React and Angular using Visual studio 2015
+
+
+•Warden Warden is a simple, cross-platform library, built to solve the problem of monitoring the resources such as the websites, API, databases, CPU etc
+
+
+•Keeping a Clean Startup.cs in Asp.Net Core
+
+
+•Getting started with Google Cloud Client Libraries for .NET
+
+
+•ASP.NET Core – Real-World ASP.NET Core MVC Filters
+
+
+•Announcing TypeScript 2.0 Beta
+
+
+•PowerShell is open sourced and is available on Linux
+
+
+•Octopus Deploy in Your Cake (C# Make)
+
+
+•Free ebook: Microsoft Azure Essentials: Fundamentals of Azure,
+
+
+•What’s In Store for C# 7.0
+
+
+•Building Your First Bot using Microsoft Bot Framework
+
+
+•Programming with Python for Data Science by Microsoft
+
+
+•Debugging BotFramework locally using ngrok
+
+
+•DataScience for Developers: Build your first predictive model with R
+
+
+•Authentication in ASP.​NET Core for your Web API and Angular2
+
+
+•Introducing .NET Standard
+
+
+•Windows Containers – Getting started – A step by step guide, walkthrough, tutorial
+
+
+•Get started with VS Code using C# and .NET Core on Windows
+
+
+•Parallel Test Execution
+
+
+•«Instant Loading» with IndexedDB (Building a PWA, Part 2)
+
+
+•Microsoft Open Sources P Microsoft has made P, its event-driven programming language, open source. P is designed to give developers a way to write safe asynchronous event-driven programs.
+
+
+•Data Science with Microsoft SQL Server 2016
+
+
+•Google releases .Net APIs for Google Cloud
+
+
+•Building your C++ application with Visual Studio Code
+
+
+•SQL SERVER – Displaying SQL Agent Jobs Running at a Specific Time
+
+
+•Azure Service Fabric Patterns and Practices
+
+
+•APPSETTINGS IN ASP.NET CORE
+
+
+•ANGULAR2 SEARCH WITH ASP.NET CORE AND ELASTICSEARCH
+
+
+•Using dotnet watch test for continuous testing with .NET Core and XUnit.net
+
+
+•.NET Core – Getting started with GIT and VSCode via Visual Studio Team Services
+
+
+•Microsoft Flow is Now Available Flow is a new cloud-based service that helps you automate tasks and business processes across multiple applications and services, such as Dropbox, Facebook, Twitter, and many others, plus Microsoft solutions like Outlook, Excel, Office 365, Onedrive and more
+
+
+•ASP.NET Core: Using view injection
+
+
+•Introducing Microsoft Teams—the chat-based workspace in Office 365
+
+
+•Serverless Computing and Workflows with Azure Functions and Microsoft Flow
+
+
+•ASP.NET Core RESTful Web API versioning made easy
+
+
+•Azure Container Service: the cloud’s most open option for containers
+
+
+•Build your first container using Docker on Hyper‑V
+
+
+•Hosting and scaling your apps with Azure Container Service
+
+
+•Office UI Fabric
+
+
+•Visual Studio 2017 Release Candidate
+
+
+•Microsoft Azure Announces Industry’s First Cloud Bot-as-a-Service
+
+
+•Bot Framework – Solving Business Problems with the Microsoft Bot Framework
+
+
+•Use the Azure DocumentDB Emulator for development and testing
+
+
+•Convert JSON And XML Markup Into C# Classes Using Visual Studio
+
+
+•Microsoft Cognitive Services now available in portal.azure.com
+
+
+•Simple Websites using Azure Storage Blob Service
+
+
+•Put a .NET Core App in a Container with the new Docker Tools for Visual Studio
+
+
+•Getting the most out of Git
+
+
+•Use the mssql extension for Visual Studio Code
+
+
+•DocumentDB APIs and SDKs
+
+
+•An Overview of Client-Side Storage
+
+
+•Build a REST API for your Mobile Apps with ASP.NET Core
+
+
+•Using ASP.NET Core Javascript Services to Play Nice with Client-side Frameworks
+
+
+•Razor Engine for Parsing Razor Pages Stored as String
+
+
+•Relay IIS Log Entries To Read Them in Docker
+
+
+•Prefer DEFER Over ASYNC
+
+
+•Your First Angular 2, ASP.NET Core Project in Visual Studio Code – Part 1/ 6
+
+
+•Downgrading a .NET Applications from 64 bit to 32 bit for the WebBrowser Control
+
+
+•In-Memory Caching In ASP.NET Core
+
+
+•Create HTTP request pipeline using ASP.NET Core custom middleware: build/run on Mac, Windows, Linux or Docker container
+
+
+•Creating an ASP.NET Core 1.1 VS2017 Docker Application
+
+
+•Why is reflection slow?
+
+
+•SQL SERVER – How to Automatically Generate SQL Server Documentation ? - dbForge Documenter for SQL Server from Devart
+
+
+•Create great looking, fast, mobile apps using JavaScript, Angular 2, and Ionic 2
+
+
+
+
+
+
+2017
+
+•Using Azure App Service Authentication with ASP.NET (Classic) MVC Applications
+
+
+•Getting started with Azure Functions and using them within Logic Apps
+
+
+•Performance comparison of different data pipelines in .NET
+
+
+•Sending Proactive Botframework Messages
+
+
+•Creating a WebSockes Middleware for ASP.NET Core
+
+
+•New Year’s Resolution: Learn Docker
+
+
+•Five Methods To Deal With Errors In ASP.NET Core
+
+
+•Service Bus, .NET Standard, and Open Source
+
+
+•Simpler web payments: Introducing the Payment Request API
+
+
+•Deconstruction In C# 7.0
+
+
+•Paging with Entity Framework Core
+
+
+•How six lines of code + SQL Server can bring Deep Learning to ANY App
+
+
+•Create and deploy an ASP.NET Core Web API to Azure Windows
+
+
+•Lockbox - Lockbox is a dead simple, cross-platform library (API & Client), built to save your credentials (e.g. app settings) in a centralized and secured storage
+
+
+•Create you first ASP.NET Core App and host it in a Linux Docker container on Microsoft Azure (Part 1/3)
+
+
+•ASP.NET Core – Part 1: Debugging ASP.NET Core Applications On Visual Studio Code
+
+
+•A Prettier JavaScript Formatter
+
+
+•How to Use React with Visual Studio and ASP.NET Web API
+
+
+•Cognitive Services – Enable Natural Language Interaction with LUIS
+
+
+•What’s So Great About Tuples?
+
+
+•MoreLINQ: Extensions to LINQ to Objects
+
+
+•How to Send Daily SMS Reminders Using C#, Azure Functions and Twilio
+
+
+•.NET Core Image Processing
+
+
+•Project.json to MSBuild conversion guide
+
+
+•What’s new in IIS 10 – Microsoft Internet Information Services 10 New Features
+
+
+•Creating solid classes with AutoFac – Benny Michielsen
+
+
+•Anti-Forgery Tokens and ASP.NET Core APIs
+
+
+•Happy 15th Birthday .NET!
+
+
+•Migrating from .NET Framework to .NET Core
+
+
+•Set up SSL on GitHub Pages with custom domain using Azure
+
+
+•How to Use Azure Functions from the Azure Portal
+
+
+•Docker – New .NET Core tooling
+
+
+•SQL Database Query Editor available in Azure Portal
+
+
+•Visual Studio 2017 is coming on March 7
+
+
+•C# 7.0 – Pattern Matching
+
+
+•Introduction to Distributed Publish-Subscribe in Akka.NET
+
+
+•Tutorial: Policy-based Authorization in ASP.NET Core
+
+
+•Building Single Page Applications on ASP.NET Core with JavaScriptServices
+
+
+•dotnetify Simple, lightweight yet powerful way to build real-time HTML5/C# .NET web apps.
+
+
+•Enable Response Compression In ASP.NET Core In 5 Easy Steps
+
+
+•Asynchronous vs Deferred JavaScript
+
+
+•Serverless architecture with Azure
+
+
+•Using Azure Functions and Microsoft Flow to Send Notifications for NuGet Package Downloads
+
+
+•Rapid API Development with Azure Functions
+
+
+•Build an API Service in ASP.NET Core with Twilio, Stripe, and Stormpath
+
+
+•Create great looking, fast, mobile apps using JavaScript, Angular 2, and Ionic 2
+
+
+•OzCode: Debugging extension for Visual Studio
+
+
+•What’s new in FakeItEasy 3.0.0?
+
+
+•Improving security in ASP.NET MVC using custom headers | elmah.io
+
+
+•.NET Framework – Immutable Collections
+
+
+•5 Reasons You Should Use the Brand-New C# 7.0 in Your WebDriver Tests – CodeProject
+
+
+•Building microservices with ASP.NET Core (without MVC) | StrathWeb. A free flowing web tech monologue.
+
+
+•Store.js v2.0 Cross-browser storage for all use cases • Used across the web • See below for v2.0 news!
+
+
+•F# |> BABEL – The compiler that emits JavaScript you can be proud of!
+
+
+•Glyphfriend 2.1 Released! Now with Library Filtering
+
+
+•.NET Core Comes Quietly to Raspberry Pi
+
+
+•Containers – Modernizing Traditional .NET Apps with Docker
+
+
+•Getting to Know the Redux Pattern
+
+
+•WebSockets support in ASP.NET Core | Microsoft Docs
+
+
+•Shutting down CodePlex
+
+
+•.NET – Dynamically generating classes in runtime Reflection API in .NET is one of the most powerful and incredible features of it
+
+
+•Configure and deploy Azure Functions with Kudu | elmah.io
+
+
+•ASP.NET Core Anatomy – UseMvc UseMvc, an IApplicationBuilder extension which registers the MVC middleware into your application pipeline so that the MVC framework can handle requests and return the appropriate response.
+
+
+•Essential .NET – Understanding C# foreach Internals and Custom Iterators with yield
+
+
+•Announcing the .NET Framework 4.7
+
+
+•Building Scalable and Resilient Web Apps with Microsoft Azure
+
+
+•Introduction to Azure Service Fabric
+
+
+•A library for building cross-platform apps – ReactXP
+
+
+•Glimpse v2 Beta1 Released!
+
+
+•JWT Validation and Authorization in ASP.NET Core | .NET Web Development and Tools Blog
+
+
+•Announcing Azure SDK for Node.js 2.0 preview | Blog | Microsoft Azure
+
+
+•ASP.NET Core – Real-World ASP.NET Core MVC Filters
+
+
+•dotnet/BenchmarkDotNet: Powerful .NET library for benchmarking
+
+
+•Python in SQL Server 2017: enhanced in-database machine learning
+
+
+•Azure Functions
+
+
+•Basic repository generator in C#
+
+
+•Serverless C# with Azure Functions: HTTP-Triggered Functions
+
+
+•Using Kudu and deploying apps into Azure
+
+
+•Introduction to Azure Cosmos DB
+
+
+•Azure Application Architecture Guide
+
+
+•Covariance, Contravariance and Invariance in C# – CodeProject
+
+
+•CSRF Tokens In ASP.net Core – Dot Net Core Tutorials
+
+
+•Microsoft extends Azure managed database services with introduction of MySQL and PostgreSQL | Blog | Microsoft Azure
+
+
+•Handling 404 Not Found in Asp.Net Core
+
+
+•ASP.NET + Node.js = JavaScript Services
+
+
+•Build a CI/CD pipeline from Visual Studio
+
+
+•Free eBook/Guide on ‘.NET Microservices – Architecture for Containerized .NET Applications’
+
+
+•Priority Queues with Azure Service Bus
+
+
+•Using .NET and Docker Together
+
+
+•Handling errors in an ASP.NET Core Web API
+
+
+•Dear DocumentDB customers, welcome to Azure Cosmos DB!
+
+
+•Kubernetes in action: How orchestration and containers can increase uptime and resiliency
+
+
+•Breaking out with CSS Grid explained
+
+
+•Bypassing IIS Error Messages in ASP.NET
+
+
+•Using ImageSharp to resize images in ASP.NET Core – Part 4: saving to disk
+
+
+•C# 7.2 and 8.0 Roadmap
+
+
+•Running tests for .NET and Node.js on Travis CI
+
+
+•Creating your first shared library in .NET Core
+
+
+•Documenting ASP.NET Core API with Swagger
+
+
+•How to build a public anonymous chat app using .NET and Pusher
+
+
+•Microdot: Easily create .NET Microservices with Orleans
+
+
+•WebAssembly 101: a developer’s first steps
+
+
+•Powe[R] BI: Free e-book on using R with Power BI
+
+
+•Building .NET Core apps with BitBucket Pipelines and Docker
+
+
+•Automate Testing and Running Apps with dotnet watch
+
+
+•Create a Free Private NuGet Server with Continuous Deployment using VSTS
+
+
+•Cake – Cake v0.20.0 released Cake (C# Make) is a cross platform build automation system with a C# DSL to do things like compiling code, copy files/folders, running unit tests, compress files and build NuGet packages.
+
+
+•Cashew, an open source caching library for HTTP responses
+
+
+•C# async await Tutorial: Understanding & Visualizing Tasks
+
+
+•Taritsyn/BundleTransformer: Bundle Transformer
+
+
+•Internet of Things – Use Azure IoT Suite to Boost IoT Development
+
+
+•Don’t Code Tired | Testing ASP.NET Core Controllers in Isolation with Mock Objects and Moq
+
+
+•How to run C# code without building the whole project - Ctrl + E, E – the best Visual Studio shortcut I’ve seen so far!
+
+
+•Machine Learning for Developers
+
+
+•Hashing, Encryption and Random in ASP.NET Core
+
+
+•Computing Technical Debt with NDepend
+
+
+•Generate C# API Documentation with Wyam
+
+
+•MessagePack is a binary serialization format. It’s fast and space efficient – more compact than either JSON or BSON.
+
+
+•Automating .NET Core deployments to different platforms with Cake | Jeremy Lindsay
+
+
+•Measuring your code’s performance during development with BenchmarkDotNet – Methods with parameters
+
+
+•Introducing Microsoft Power BI
+
+
+•Calling a custom executable from Cake using StartProcess
+
+
+•Ref, Ref Return and Ref Local In C#
+
+
+•A guide to caching in ASP.NET Core
+
+
+•Vue.js server-side rendering with ASP.NET Core
+
+
+•ASP.NET Core – ASP.NET Core with Angular, Web API and Azure DocumentDB
+
+
+•Fast and Easy Containers: Azure Container Instances
+
+
+•Swashbuckle (Swagger) Customization for WebAPI
+
+
+•Introducing Support for Brotli Compression
+
+
+•Custom response caching in ASP.NET Core (with cache invalidation)
+
+
+•Serialize all errors as JSON in ASP.NET Core
+
+
+•Tag Helpers provide us with means to change and enhance existing HTML elements in our views.
+
+
+•Microsoft.AspNetCore 2.0.0 officially released!
+
+
+•.NET and WebAssembly – Is this the future of the front-end?
+
+
+•.NET Foundation – Welcome Akka.NET to the .NET Foundation
+
+
+•Announcing deploy to Azure app service Jenkins plugin and more
+
+
+•LINQPad – The .NET Programmer’s Playground
+
+
+•Using bearer tokens in ASP.NET Core
+
+
+•Announcing .NET Standard 2.0
+
+
+•Announcing .NET Core 2.0
+
+
+•Scaling Azure Functions with Durable Functions Serverless compute is the latest advancement in Platform as a Service (PaaS) capabilities in the cloud.
+
+
+•Announcing the Coco Framework for enterprise blockchain networks
+
+
+•Using the .NET IL Linker The .NET team has built a linker to reduce the size of .NET Core applications. It is built on top of the excellent and battle-test...
+
+
+•Getting Started | graphql-dotnet
+
+
+•Architecting Web API Project With Repository Layer,Dependency Injection And Entity Framework 6
+
+
+•Calling REST API Service From SQL Server Using C# SQL CLR
+
+
+•Icecream-Burglar/WaterLogged: .NET logging library .NET logging library
+
+
+•dotnet-architecture/eShopOnContainers: Easy to get started sample reference microservice and container based application.
+
+
+•mariuszkerl/AspNetCoreSubdomain: Simple usage lib for subdomain routing in ASP.NET Core MVC
+
+
+•Server-Sent Events (or WebSockets) broadcasting in load balancing scenario with Redis
+
+
+•Development With A Dot – SignalR in ASP.NET Core
+
+
+•Using StructureMap with ASP.NET Core
+
+
+•nopCommerce – ASP.NET Open-source Ecommerce Shopping Cart Solution
+
+
+•Multi-tenant ASP.NET Core 5 – Implementing database per tenant strategy
+
+
+•Creating a CI/CD pipeline on Azure Container Services with Kubernetes and Visual Studio Team Services
+
+
+•React Native + SignalR + .NET Core with dotNetify – Hacker Noon
+
+
+•ASP.Net Core & Angular OpenID Connect using Keycloak Keycloak is an open source identity provider owned by Red Hat. It allows to easily add authentication to any application and offer... 
+
+
+•Dissecting the local functions in C# 7
+
+
+•Serverless for all developers: bringing Azure Functions to Linux, Mac, planet scale NoSQL, real-time analytics, and productivity apps
+
+
+•Single Page Applications with Vue.js – Deploy on Azure
+
+
+•Microsoft recently announced Visual studio code tools for AI which is an extension to build, test, and deploy Deep Learning / AI s...
+
+
+•Azure Container Instances: Get containers up and running in seconds 
+
+
+•Overview of asymmetric encryption in .NET
+
+
+•.NET Core DevOps with Docker, Travis CI and Rancher – part 1 | Piotr Gankiewicz
+
+
+•How to Build a Kubernetes Cluster with ARM Raspberry Pi then run .NET Core on OpenFaas
+
+
+•Upload Files from a URL with Azure Logic Apps
+
+
+•Compressing Strings Using GZip in C#
+
+
+•Modernize existing .NET applications with Azure cloud and Windows Containers
+
+
+•Handling conditional requests in ASP.NET Core MVC
+
+
+•Introducing API Analyzer
+
+
+•Fable is an F# to JavaScript compiler powered by Babel, designed to produce readable and standard code
+
+
+•VueJS vs Angular vs ReactJS with Demos
+
+
+•Deploying a .NET Core 2 app to a Raspberry Pi with Cake and PuTTY saved sessions
+
+
+•Using ASP.NET ModelState With Vue.js
+
+
+•WebOptimizer - Lightweight bundling, minifying, and compression, for CSS and JavaScript with ASP.NET Core and Smidge
+
+
+•Vulnerability Assessment is a scanning service built into Azure SQL Database.
+
+
+•Tackling Technical Debt using NDepend
+
+
+•Introducing Visual Studio Live Share
+
+
+•Utilizing Save-Data client hint in ASP.NET Core MVC
+
+
+•CI/CD with .NET Core 2.0, VS Code, GitHub, Azure, and Docker
+
+
+•Azure Database Migration Service | Microsoft Azure
+
+
+•AzureSql as Json Serializer : Blazing fast microservice
+
+
+•Dissecting the async methods in C#
+
+
+•Microsoft doubles down on Kubernetes for Azure
+
+
+•Create Precompiled Azure Functions With Azure Event Grid Triggers
+
+
+•Strategy Pattern Implementations In C#
+
+
+•Support Multiple Versions of ASP.NET Core Web API
+
+
+•Nethereum is the.Net integration library for Ethereum, simplifying the access and smart contract interaction with Ethereum nodes b...
+
+
+•Hangfire: Task Scheduler for .NET
+
+
+•Announcing the General Availability of Azure Bot Service and Language Understanding
+
+
+•Breaking Down Dependency Injection and Inversion of Control in C# with SimpleInjector
+
+
+•Building ASP.NET Core apps using Cake in Docker
+
+
+•Get Started Building Microservices with ASP.NET Core and Docker in Visual Studio Code
+
+
+
+
+
+
+2018
+
+•Deployments with Zero Downtime in ASP.NET
+
+
+•Live Unit Testing in Visual Studio 2017
+
+
+•Let’s Encrypt Certificates TLS – Securing IIS Web Sites with Let’s Encrypt Certificates
+
+
+•Open Source .NET – 3 years later
+
+
+•Akkling – the unofficial official Akka.NET F# API
+
+
+•An Introduction to Azure Event Grid
+
+
+•Exploring PowerShell with graphical user interface.
+
+
+•Tools for bundling and minification in ASP.NET Core
+
+
+•SQL Keys in Depth
+
+
+•Running ASP.NET Core in an Alpine Linux Docker Container – A True Micro Service (21MB)
+
+
+•Setting Up A Private Nuget Server – Part 1 : Intro & Server Setup
+
+
+•Simulating Bad Networks to Test SQL Server Replication – Simple Talk
+
+
+•Push Notifications and ASP.NET Core – Part 1 (Push API)
+
+
+•Microservices: Why choose Containers over Virtual Machines.
+
+
+•Cierge – passwordless authentication done right.
+
+
+•JWT Authentication with ASP.NET Core 2 Web API, Angular 5, .NET Core Identity and Facebook Login
+
+
+•Optimize your Azure spend – Premier Developer
+
+
+•8 practical tips for learning ASP.NET Core MVC· jonhilton.net
+
+
+•LiteDB: Embedded .NET NoSQL Database
+
+
+•64 bit ASP.NET Core on Azure App Service
+
+
+•Introducing Jasper — Asynchronous Messaging for .Net
+
+
+•Machine Learning: An Introduction
+
+
+•Multi-tenant web apps with ASP.NET Core and Postgres
+
+
+•Headless E2E Testing with Chrome in Visual Studio Team Services
+
+
+•How to distribute a .NET Core application to users who don’t have .NET Core installed
+
+
+•TensorFlow API for .NET languages
+
+
+•Programming The Blockchain in C#
+
+
+•Orleans Smart Cache Pattern
+
+
+•Simplest WCF REST Web Service
+
+
+•The performance characteristics of async methods in C#
+
+
+•History and Evaluation of Cloud Computing
+
+
+•Signals in C#
+
+
+•Microsoft MakeCode
+
+
+•Service Fabric 6.1 Release
+
+
+•Bootstrap 4 Released
+
+
+•Span – .NET Performance and Reliability
+
+
+•Building .NET Core 2.0 web apps with Vue.js single file components using VS Code
+
+
+•Jenkins on Azure: from zero to hero
+
+
+•Understanding Virtualization and Hypervisors
+
+
+•Zero to App in 20 Minutes: Build Your First Chat App with Microsoft Azure, Visual Studio App Center, and Rapid
+
+
+•Automated Browser Testing With The WebDriver API
+
+
+•Android Emulator Quick Boot
+
+
+•FullHuman/purgecss: Remove unused css
+
+
+•Microsoft Visual Studio DevOps Hands-on-Labs
+
+
+•The reasons behind why I don’t use AutoMapper.
+
+
+•Blazor: a technical introduction
+
+
+•Paste JSON as Code – quicktype
+
+
+•Sieve is a simple, clean, and extensible framework for .NET Core that adds sorting, filtering, and pagination functionality
+
+
+•Build CRUD operations in SPA using Vue.js, .NET Core 2.0 and Azure Cosmos DB
+
+
+•Defining Custom Logging Messages Using LoggerMessage.Define In ASP.NET Core
+
+
+•PDF Generation in Azure Functions V2
+
+
+•Unit Testing with the HttpClient
+
+
+•Containers - What Are They Good For? Local Dependencies
+
+
+•Containers - What Are They Good For? Local Dependencies
+
+
+•Identify users and their permissions with JWTs and ASP.NET Core WebAPI
+
+
+•Enforce SSL and use HSTS in .Net Core(2.0): .Net Core security Part I
+
+
+•Creating a chat application using React and ASP.​NET Core - Part 4
+
+
+•Scalable and Performant ASP.NET Core Web APIs: Filtering and Searching carlrippon.com .net, c#, asp.net-core, sql-server
+
+
+•Use DbContextPooling to improve the performance: .Net Core 2.1 feature neelbhatt.com .net, c#, visual-studio, .net-core, asp.net-core
+
+
+•Turning a ASP.NET Core website into a Progressive Web App (PWA) blog.elmah.io asp.net-core
+
+
+•User Authentication with Vue.js, ASP.NET Core 2 and Facebook Login fullstackmark.com .net-core
+
+
+•C# - Create an IoC Container from Scratch youtube.com c#
+
+
+•Scalable and Performant ASP.NET Core Web APIs: Client Caching carlrippon.com .net, c#, visual-studio
+
+
+•Redis backed response caching in ASP.NET Core tpeczek.com asp.net-core
+
+
+•GraphQL with ASP.NET Core (Part- I : Hello World) fiyazhasan.me asp.net-core
+
+
+•Scalable and Performant ASP.NET Core Web APIs: Server Caching carlrippon.com .net, c#, visual-studio
+
+
+•Remote Views in Vue.js wildermuth.com javascript
+
+
+•Blazor and .NET Core hosting – the future’s bright tdwright.co.uk .net-core
+
+
+•ASP.NET Core Configuration Tips davidpine.net asp.net-core
+
+
+•Service Fabric is going open source microsoft.com azure
+
+
+•Extension Methods In C# (With Functional LINQ Tip) - YouTube youtube.com c#
+
+
+•Scalable and Performant ASP.NET Core Web APIs: Asynchronous Code carlrippon.com .net, c#, visual-studio
+
+
+•ASP.NET MVC 5 with BDD ,Onion/Clean Architecture, Living documentation and a CI/CD pipeline from scratch microsoft.com asp.net-mvc
+
+
+•A Few Great Ways to Consume RESTful APIs in C# dzone.com .net
+
+
+•.NET Fake JSON Server github.com c#, asp.net-core, websockets, swagger, local-storage
+
+
+•Private Protected Access Modifier in C# 7.2 - Productive C# productivecsharp.com .net
+
+
+•How I Made LINQ 6X Faster By Using A Functional Optimization! jamesmichaelhickey.com .net-core, asp.net-core, c#, performance
+
+
+•Deploy .Net Core application to IIS: Step by step guide neelbhatt.com .net, c#, visual-studio, .net-core
+
+
+•Automatic Unit Testing in .NET Core plus Code Coverage in Visual Studio Code hanselman.com .net
+
+
+•ASP.NET Core Dependency Injection - How to Register Generic Types stevejgordon.co.uk asp.net
+
+
+•Use the power of Azure Functions and Cognitive Services to collect geolocation information patrickvankleef.com .net, azure
+
+
+•Writing a GitHub Webhook as an Azure Function thomaslevesque azure
+
+
+•OAuth 2.0 and OpenID Connect (in plain English) youtube open-source
+
+
+•Announcing HTTP/2 support in Azure App Service microsoft azure
+
+
+•Integrating Selenium tests in a release pipeline microsoft testing
+
+
+•Updating jQuery-based Lazy Image Loading to IntersectionObserver hanselman javascript
+
+
+•ASP.NET Core Web API Multi-Tenant JWTs carlrippon asp.net-core
+
+
+•Tuning performance on Azure websites using remote profiling blog.elmah .net, c#, azure, performance
+
+
+•Validating fields of NHibernate model cezarypiatek.github .net, c#, sql-server
+
+
+•How To Create NuGet Packages gaprogman .net-core
+
+
+•Sending Push Notifications from a Azure Function blog.verslu azure
+
+
+•Canceling JWT tokens in .NET Core piotrgankiewicz .net-core
+
+
+•Blazor, Razor, WebAssembly, and Mono daveaglick .net-core
+
+
+•Azure Container Instances now generally available microsoft azure
+
+
+•ASP.NET Core Dependency Injection - Registering Multiple Implementations of an Interface stevejgordon.co asp.net-core
+
+
+•Azure Deployment Slots for Azure Function dailydotnettips azure
+
+
+•Introducing ML.NET: Cross-platform, Proven and Open Source Machine Learning Framework microsoft open-source
+
+
+•Announcing Microsoft's own Content Delivery Network microsoft azure
+
+
+•Diary Of A Net Developer - Learning React jonhilton javascript
+
+
+•Creating, Deploying, and Debugging an ASP.NET Core Application on Azure red-gate asp.net-core, azure
+
+
+•Azure SignalR Service, a fully-managed service to add real-time functionality microsoft azure
+
+
+•Importing JSON Collections into SQL Server red-gate sql-server
+
+
+•Microsoft’s Approach to AI microsoft tools
+
+
+•Getting Started With Docker – An Introduction gaprogman docker
+
+
+•C# Debug vs. Release builds and debugging in Visual Studio benhall visual-studio
+
+
+•Logging with ElasticSearch, Kibana, ASP.NET Core and Docker humankode .net-core, elastic-search, kibana, docker, c#
+
+
+•Dependency injection into actions in ASP.NET Core MVC 2.1 strathweb asp.net-core
+
+
+•Under the hood of ASP.NET Core WebHooks - Introduction tpeczek asp.net-core
+
+
+•Publish Subscribe Design Pattern In C# kudchikarsk.github c#
+
+
+•Understanding URL Re-write microsoft azure
+
+
+•Test Strategy for Microservices gocd microservices
+
+
+•Pushing NuGet packages built in Docker by running the container andrewlock docker
+
+
+•Getting started with Docker and Kubernetes on Windows 10 learnk8s docker
+
+
+•Working with Moment.JS techxposer javascript
+
+
+•Using npm, Webpack, and TypeScript to create simple ASP.NET Core web app codingsight .net, asp.net, asp.net-core, visual-studio, vs
+
+
+•Deploy Your ASP.NET Core App to Azure okta .net, c#, visual-studio, azure, asp.net-core
+
+
+•Debug .NetCore Containers in Docker and Kubernetes blog.quickbird .net-core
+
+
+•Tools for Exploring .NET Internals mattwarren .net
+
+
+•Running ASP.NET Core application as Windows service gunnarpeipman .net-core
+
+
+•Implementing Medium's Passwordless Authentication using ASP.NET Core Identity scottbrady91 asp.net-core
+
+
+•Containers - What Are They Good For? Crafting our Build Environments jimmybogard docker
+
+
+•Writing logs to Elasticsearch with Fluentd using Serilog in ASP.NET Core andrewlock asp.net-core
+
+
+•Example Azure Implementation for Government Agencies microsoft azure
+
+
+•Coravel: .Net Core Meet Laravel github c#, .net-core, asp.net-core
+
+
+•Blazor it’s here: how to write C# in the browser! productivecsharp .net, c#, visual-studio
+
+
+•Static website hosting for Azure Storage now in public preview microsoft azure
+
+
+•Why Kubernetes is The New Application Server redhat azure
+
+
+•Under the hood of ASP.NET Core WebHooks - Signature Validation tpeczek asp.net-core
+
+
+•Dynamic Binding in C# dotnetcurry c#
+
+
+•Garbage collection, a memorandum on memory in C# endjin c#
+
+
+•REST vs. GraphQL: A Critical Review blog.goodapi open-source
+
+
+•Configuring HTTPS in ASP.NET Core 2.1 net-hacker asp.net-core
+
+
+•Automatic ModelState Validation for ASP.NET Core daniellittle asp.net-core
+
+
+•What is Azure Blob Rehydration dailydotnettips azure
+
+
+•Demonstrate a SQL Server Architecture with Lego mssqltips sql-server
+
+
+•Cross Platform Mobile Apps with .NET and Uno medium .net
+
+
+•Understanding Produces and Consumes Attribute in MVC 6
+
+
+•Machine Learning with IoT Devices on the Edge
+
+
+•Wikidata on Azure: Towards simple analytic queries
+
+
+•Using the Retry pattern to make your cloud application more resilient
+
+
+•Decentralized Applications with Azure Blockchain as a Service
+
+
+•mikependon/RepoDb: A dynamic, lightweight and fast repo-based ORM .NET Library.
+
+
+•Azure App Service Web Apps
+
+
+•How to Create Health Checks in ASP.NET Core
+
+
+•Writing Honest Methods in C#
+
+
+•Using Middleware to Log Requests and Responses in ASP.NET Core
+
+
+•Working with Polly - Using the Context to Obtain the Retry Count for Diagnostics
+
+
+•Containers - What Are They Good For? Running Our CI Builds
+
+
+•Composition and Interfaces in OOP World
+
+
+•C# 8: Indexes and Ranges
+
+
+•Writing Multitenant ASP.NET Core Applications
+
+
+•The ASP.NET Core Generic Host: namespace clashes and extension methods
+
+
+•Zero Downtime Deployments In An IIS World
+
+
+•Upgrade your ASP.NET Core 2.1 App to Angular 6
+
+
+•Making your Microservices Resilient and Fault Tolerant
+
+
+•Guard - A fast, extensible argument validation library
+
+
+•Vue CLI 3: A Game Changer For Frontend Development
+
+
+•Micro Services with Azure Functions — PDF Download
+
+
+•Timsort — the fastest sorting algorithm you’ve never heard of
+
+
+•Service Fabric and Kubernetes comparison, part 1
+
+
+•Safely Storing Sensitive Configuration Data in .NET Core
+
+
+•Async/Await For The Rest Of Us
+
+
+•Running smoke tests for ASP.NET Core apps in CI using Docker
+
+
+•Building a CachedRepository in ASPNET Core
+
+
+•Turn your whiteboard sketches to working code in seconds with Sketch2Code
+
+
+•Never Mind JavaScript, Here’s Blazor
+
+
+•Getting Started with Machine Learning using TensorFlow and Docker
+
+
+•Continuous deployment to Azure in Visual Studio Team Service
+
+
+•Connect to Microsoft SQL server from Nodejs
+
+
+•Calling REST API Service From SQL Server Using C# SQL CLR
+
+
+•Go on Azure - YouTube
+
+
+•Thoughts about .NET, The Cloud, AI, ML, and teaching software engineers | endjin blog
+
+
+•Streaming in ASP.NET Core SignalR
+
+
+•Serverless Best Practices
+
+
+•NLog vs log4net vs Serilog: Compare .NET Logging Frameworks
+
+
+•Introducing Azure DevOps
+
+
+•Implementing Multiple Identities in your .NET Core Web App
+
+
+•An early look at Reporting API in ASP.NET Core
+
+
+•Distributed .NET Core (an open microservices course)
+
+
+•Azure DevOps Continuous Build/Deploy/Test with ASP.NET Core 2.2 Preview in One Hour
+
+
+•Announcing Azure Pipelines with unlimited CI/CD minutes for open source
+
+
+•A complete containerized .NET Core Application microservice that is as small as possible
+
+
+•Introducing Microsoft.com/Learn
+
+
+•Go vs C#, part 2: Garbage Collection
+
+
+•Customizing ASP.​NET Core Part 01: Logging
+
+
+•Customizing ASP.​NET Core Part 02: Configuration
+
+
+•What I've Learned So Far Building Coravel (Open Source .NET Core Tooling) - Part 1
+
+
+•Customizing ASP.​NET Core Part 03: Dependency Injection
+
+
+•Customizing ASP.​NET Core Part 04: HTTPS
+
+
+•Introduction to Dependency Injection in C# using Autofac
+
+
+•Unit Testing your Web App with Structure
+
+
+•Managing HTTP Requests in ASP.NET Core
+
+
+•Hello, Create React App 2.0!
+
+
+•HTTP/2 and ASP.NET Core MVC - Protocol based content delivery
+
+
+•Fun with SQL Server Containers
+
+
+•Deploying A Blazor Application On Azure
+
+
+•ASP.NET Core - check missing dependencies on startup
+
+
+•How to use the TestCase attribute in C# and NUnit
+
+
+•Our favourite .NET, Azure and C# podcasts
+
+
+•Learning by doing - Implementing Redis distributed cache health check for ASP.NET Core
+
+
+•Learning JavaScript objects
+
+
+•Cookie Security
+
+
+•Azure Functions Dependency Injection with Autofac
+
+
+•Rust can be difficult to learn and frustrating, but it’s also the most exciting thing in software development in a long time
+
+
+•JWT Authentication Flow with Refresh Tokens in ASP.NET Core Web API
+
+
+•Deploying and Managing Containers on Azure
+
+
+•Azure Functions Continuous Deployment with Azure Pipelines: Part 1 - Overview
+
+
+•Using RequestSender in ASP.NET Core
+
+
+•Azure Tips and Tricks Part 175 - Machine Learning with ML.NET and Azure Functions - Part 2 of 2
+
+
+•Setting up Swagger to support versioned API endpoints in ASP.NET Core
+
+
+•Announcing WPF, WinForms, and WinUI are going Open Source
+
+
+•Introducing the Azure Blockchain Development Kit
+
+
+•Razor support in Visual Studio Code now in Preview
+
+
+•Microsoft Edge and Chromium Open Source: Our Intent
+
+
+•Razor Components for a JavaScript-Free FrontEnd in 2019
+
+
+•Building Faster Backends in ASP.NET Core
+
+
+•Alternative approach to HttpClient in Azure Functions 2.0 - bringing in HttpClientFactory
+
+
+
+
+
+
+2019
+
+•Google+ shutdown: fixing Google authentication in ASP.NET Core
+
+
+•TypeScript 2.8: Conditional Types
+
+
+•SOLID Principles in C# – Liskov Substitution Principle
+
+
+•Load your work items into Azure DevOps Boards with .NET
+
+
+•Creating a top menu search bar in Blazor
+
+
+•Find, Fix, and Avoid Memory Leaks in C# .NET: 8 Best Practices
+
+
+•Background tasks in ASP.NET Core
+
+
+•Let's Encrypt - Looking Forward to 2019
+
+
+•An alternative way to secure SPAs (with ASP.NET Core, OpenID Connect, OAuth 2.0 and ProxyKit)
+
+
+•VS Code Browser Preview
+
+
+•Comparing the top 6 .NET continuous integration build servers
+
+
+•OpenAPI (Swagger) Connected Service
+
+
+•Microsoft to launch Visual Studio 2019 on April 2
+
+
+•Individual developer settings in ASP.NET Core
+
+
+•Using Environment Variables in Azure DevOps Pipelines
+
+
+•Reducing initial request latency by pre-building services in a startup task in ASP.NET Core
+
+
+•How to Debug .NET Core Lambda Functions Locally with the Serverless Framework
+
+
+•Develop and build ASP.NET Core applications to run on Kubernetes with Draft
+
+
+•Brainstorming - Creating a small single self-contained executable out of a .NET Core application
+
+
+•Benchmarking Go vs Node vs Elixir
+
+
+•Multithreading made easy – Parallel ForEach
+
+
+•An Introduction to Optimising Code Using Span
+
+
+•I created the same app with Vuex and Redux. Here are the differences.
+
+
+•What is Service Fabric Mesh?
+
+
+•For Visual Learners: Visualizing thin ASP.NET Controllers via SOLID Principles 
+
+
+•JavaScript, CSS, HTML & Other Static Files in ASP .NET Core 
+
+
+•Easily add real-time web functionality to applications with Azure SignalR Service 
+
+
+•Building Microservices with Azure Kubernetes Service and Azure DevOps - Part 3 
+
+
+•code-server is VS Code running on a remote server, accessible through the browser 
+
+
+•Running Local Azure Functions in Visual Studio with HTTPS 
+
+
+•C# Job Queue Implementations in Depth – Part 1 
+
+
+•Scaling out ASP.NET Core SignalR using Azure Service Bus 
+
+
+•Mocking with NSubstitute 
+
+
+•Comparing ASP.NET Core IoC container service lifetimes with Autofac IoC container instance scopes 
+
+
+•Introducing AdonisUI - A Lightweight UI toolkit for WPF applications 
+
+
+•uCalc Search/Transform 
+
+
+•Getting Started with .NET Core and Docker and the Microsoft Container Registry 
+
+
+•Fetch API, Streams API, NDJSON, and ASP.NET Core MVC 
+
+
+•Azure Service Bus Message Deferral Implementation 
+
+
+•.NET Core Workers as Windows Services 
+
+
+•Distribued .NET Core - almost 20 hours long free course about Microservices 
+
+
+•Refactoring switch case statement into strategy design pattern 
+
+
+•Using Azure Service Bus Queues with ASP.NET Core Services 
+
+
+•Python in Visual Studio Code – April 2019 Release 
+
+
+•Create Progressive Web Apps with .NET using Blazor 
+
+
+•C# .NET Core wrapper for wkhtmltopdf library that uses Webkit engine to convert HTML pages to PDF. 
+
+
+•Use Chocolatey to automate application installations on a Windows development machine 
+
+
+•Pattern Matching in C# 8.0 
+
+
+•Announcing the .NET Framework 4.8
+
+
+•Using JetBrains Rider to Develop ASP.NET Core Applications on Docker 
+
+
+•The Mediator Pattern In .NET Core – Part 1 – What’s A Mediator? 
+
+
+•Immutability in C#
+
+
+•Using NoSQL Database with Dotnet Core Example
+
+
+•The ultimate guide to connection strings in web.config
+
+
+•Dockerizing a Vue App
+
+
+•Visual interface for Azure Machine Learning service
+
+
+•Moving from Node.js to .NET Core
+
+
+•Blockchain: Let’s think this through again
+
+
+•Spying on .NET Garbage Collector with .NET Core EventPipes
+
+
+•Developing a Dockerized Asp.Net Core Application Using Visual Studio Code
+
+
+•Ordered queue processing in Azure Functions with Sessions
+
+
+•Candidate Features For C# 9
+
+
+•Writing Java with Visual Studio Code
+
+
+•Repository Pattern C#
+
+
+•Investigating identity threats in hybrid cloud environments
+
+
+•Performance Tune a JavaScript Website with Chrome DevTools
+
+
+•Managing a Secure JSON Web Token Implementation
+
+
+•Auto Refreshing Cache in .NET
+
+
+•How to get HTTPS working on your local development environment in 5 minutes
+
+
+•Bidirectional Messages Streaming with .NET Core 3.0 Using gRPC
+
+
+•.NET Framework to .NET Core to Docker
+
+
+•SPA SEO: A Single-Page App Guide to Google’s 1st Page
+
+
+•Heap Sort - The Sorting Algorithm Family Reunion
+
+
+•Dapper In .NET Core – Part 1 – The What/Why/Who
+
+
+•HttpRepl: A command-line tool for interacting with RESTful HTTP services
+
+
+•Microsoft Professional Program is retiring. Introducing Microsoft Learn.
+
+
+•Web.config location element demystified
+
+
+•Debug & Catch Exceptions in Visual Studio: The Complete Guide
+
+
+•Build a ML.NET Machine Learning Model in F#
+
+
+•Understanding Azure Durable Functions - Part 7: The Function Chaining Pattern
+
+
+•JavaScript & Node.js testing best practices
+
+
+•How to automate REST API end-to-end tests in a CI environment with Postman and Newman
+
+
+•Trying to Run RSocket Server with RSocket.NET and ASP.NET Core Primitives for Non-HTTP Servers
+
+
+•Playing with the Azure CLI - Productive C# Podcast
+
+
+•How to get data for Data-Driven Tests?
+
+
+•Dependency Injection in Vue.js Applications
+
+
+•Integration Testing with xUnit
+
+
+•REST And GraphQL Are Not Your Only Choices When Building An HTTP API
+
+
+•More License Discovery With dotnet-delice
+
+
+•Visual Studio vs Rider
+
+
+•Dynamic controller routing in ASP.NET Core 3.0
+
+
+•Understanding SQL Server Deadlocks
+
+
+•Building Messaging Endpoints in Azure: WebJobs
+
+
+•Announcing .NET Core 3.0
+
+
+•A Step-by-Step Guide to Migrating a Project from ASP.NET MVC to ASP.NET Core
+
+
+•The Future of Client-Side Blazor: PWAs, Desktop/Mobile, Native (and even Flutter?)
+
+
+•OAuth authentication with Facebook and ASP.NET Core 3.0
+
+
+•HashiCorp Vault and TLS Certificate Authentication for .NET Applications
+
+
+•Windows Virtual Desktop on Azure | Released
+
+
+•Building Microservices On .NET Core – Part 7 Transactional Outbox with RabbitMQ
+
+
+•Alternative approach to HttpClient in Azure Functions 2.0 revisited - move to dependency injection
+
+
+•Introduction to Functional Programming in F# - Part 5
+
+
+•Fix max URL and query string length with web.config and IIS
+
+
+•Building and Securing Web APIs with ASP.NET Core 3.0
+
+
+•The Battle of C# to JSON Serializers in .NET Core 3
+
+
+•Iterator Pattern C#
+
+
+•C# exception handling best practices
+
+
+•Building and testing an ASP.Net Core 3.0 application using GitHub Actions
+
+
+•ASP.NET Zero is an Effective Solution for Creating Web and Mobile Apps
+
+
+•Differences Between .NET Framework, .NET Core, and .NET Standard
+
+
+•Build a .NET App Quickly with Docker
+
+
+•Anti-forgery token and anti-forgery cookie related issues
+
+
+•ConsoleGUI is a simple layout-driven .NET framework for creating console-based GUI applications.
+
+
+•What is Blazor? A Tutorial on Building Web Apps with Authentication
+
+
+•Programming languages: Python overtakes Java on GitHub as Google Dart use soars
+
+
+•How to Work with C# Vectors and Matrices for Machine Learning
+
+
+•Dapper vs EF Core Query Performance Benchmarking
+
+
+•gRPC vs HTTP APIs
+
+
+•Mediator Pattern C#
+
+
+•Instantiating an object without using its constructor in C#
+
+
+•Build a Simple Microservice with C# Azure Functions
+
+
+•ASP.NET Core Web API Versioning
+
+
+•Kotlin is like C#
+
+
+•How to simulate AutoMapper that works during the build time
+
+
+•JavaScript Visualized: Event Loop
+
+
+•Building Modern Cloud Applications using Pulumi and .NET Core
+
+
+•Deep Learning vs. Machine Learning
+
+
+•The ultimate guide to secure cookies with web.config in .NET
+
+
+•Run C# natively in the browser through the web assembly via mono-wasm
+
+
+•Getting Started with Python in Visual Studio Code
+
+
+•Create serverless applications (7 hr 30 min)
+
+
+
+
+
+
+2020
+
+•Tracing .NET Core applications
+
+
+•JavaScript: Understanding Generators
+
+
+•Data Shaping in ASP.NET Core Web API
+
+
+•Switch Expression in C# 8
+
+
+•MediatR 8.0 Released
+
+
+•Building Microservices with gRPC and .NET
+
+
+•Create fake user for ASP.NET Core controller tests
+
+
+•ASP.NET Core: Microservices and Multi-tenancy
+
+
+•How Blazor Is Going to Change Web Development
+
+
+•Publish a self-contained .NET Core 3.1 app on Azure DevOps
+
+
+•Introduction to Akka.Streams
+
+
+•Blazor Makes Its Way Into Cross-Platform Mobile App Development
+
+
+•WinAppDriver and Desktop UI Test Automation
+
+
+•Getting Started with Git and Azure DevOps: The Ultimate Guide
+
+
+•Using Docker for Local SQL Server Development
+
+
+•Choosing a “Modern” React.js + .Net Core Stack
+
+
+•ASP.NET Core in Azure App Services Docker Images - Part 1
+
+
+•Top 10 .NET Core Libraries Every Web Developer Should Know
+
+
+•Jupyter Notebooks in Visual Studio Code
+
+
+•Getting Started with Visual Studio Online – Cloud IDE
+
+
+•#150: Getting started with .NET Core on Linux
+
+
+•Elastic Jobs in Azure SQL Database – What and Why
+
+
+•Should I Use A Microservices Architecture?
+
+
+•Sending automatic messages to Slack from ASP.NET Core with Hangfire
+
+
+•How to Build Forms with React the Easy Way
+
+
+•Dapr: Debugging .NET Core with Visual Studio Code
+
+
+•Clean up your .NET with the Dispose Pattern
+
+
+•Using dotnet new templates to streamline microservices development
+
+
+•The ASP.NET Core security headers guide
+
+
+•Scoping in JavaScript: The Basics
+
+
+•Why SvelteJS may be the best framework for new web devs
+
+
+•Graph Query Language Comparison Series - Gremlin vs Cypher vs nGQL
+
+
+•Creating storage accounts and blob containers using Azure fluent API-s
+
+
+•Class definitions in TypeScript
+
+
+•CRUD using Blazor and Entity Framework Core
+
+
+•C# 8 asynchronous streams
+
+
+•Build apps for free with Azure Cosmos DB Free Tier
+
+
+•ASP.NET Core in Azure App Services' Docker Images - Part 3
+
+
+•Windows Terminal: the secret to command line happiness!
+
+
+•Upload and resize an image with ASP.NET Core and ImageSharp
+
+
+•Make your csharp applications faster with LINQ joins
+
+
+•Building a GitHub App With Node.js
+
+
+•npm is joining GitHub
+
+
+•Visual Studio Code Docker extension 1.0 – Better than Ever!
+
+
+•Using GitHub Actions to deploy a .Net Web App
+
+
+•Learning and documenting .NET with dotnet try
+
+
+•Flexible CI/CD with Kubernetes, Helm, Traefik and Jenkins
+
+
+•Continuous integration and deployment for desktop apps with GitHub Actions
+
+
+•Offline storage in a PWA
+
+
+•gRPC & ASP.NET Core 3.1: How to create a gRPC service ?
+
+
+•Using the OAuth 2.0 device flow to authenticate users in desktop apps
+
+
+•Publish Nuget packages in Azure DevOps Pipelines
+
+
+•Getting Started With .NET Localization
+
+
+•Displaying enum as select list in ASP.NET Core
+
+
+•How to run locally build docker images with Kubernetes
+
+
+•CSS is hard, Blazor and Tailwind CSS makes it easier
+
+
+•web-worker
+
+
+•Simple Retry Policy with Polly
+
+
+•Practical Reason why choose an ORM over raw ADO.NET
+
+
+•Microsoft’s Making Azure AD SSO "Free"
+
+
+•Did you know ? Easy and custom debugging with DebuggerDisplay and DebuggerTypeProxy attributes on Visual Studio
+
+
+•Demo App using React/Redux/Typescript and Hooks
+
+
+•Access ASP .NET Core website hosted on IIS Express from a phone
+
+
+•Why use DTOs (Data Transfer Objects)?
+
+
+•Why You Should Prefer Singleton Pattern over a Static Class
+
+
+•Web Api Testing
+
+
+•Using Dapper in ASP.NET Core applications
+
+
+•Save money on Azure with cost analysis and free tools
+
+
+•Pacco - sample microservices solution in .NET Core 3.1 based on the cloud-agnostic approach.
+
+
+•How to implement Producer/Consumer with System.Threading.Channels
+
+
+•Handling Integration Tests in a CI pipeline - part 1
+
+
+•Getting Started with Visual Studio Codespaces – Cloud IDE
+
+
+•Ever wonder how much time it takes to learn Blazor? Only 368 minutes!
+
+
+•EF Core and Cosmos DB with Blazor WebAssembly
+
+
+•Deploying a Static Site to Azure Using the az CLI
+
+
+•Decompilation support in OmniSharp and C# Extension for VS Code
+
+
+•Consuming message queues using .net core background workers - part 1: message queues
+
+
+•Building End-to-End Diagnostics: OpenTelemetry Integration
+
+
+•nopCommerce running in Azure (PaaS)
+
+
+•PowerShell 7 Video Series
+
+
+•DocFX is an open source, static site generator
+
+
+
+
+
+
+
+Links
+
+•MSDN Magazine https://docs.microsoft.com/en-us/archive/msdn-magazine/msdn-magazine-issues
+
+
+•Setting up a Maintenance Plan to Backup Databases
+
+
+•https://www.upwork.com/q/Microsoft-Web-Developers
+
+
+•http://www.aspconf.net/
+
+
+•http://www.hanselman.com/blog/FreeASPNETTrainingVideosFromAspConfNowAvailableForDownloadOrStreaming.aspx
+
+
+•https://channel9.msdn.com/Blogs/How-Do-I
+
+
+•https://docs.microsoft.com/en-us/archive/blogs/mssmallbiz/large-collection-of-free-microsoft-ebooks-for-you-including-sharepoint-visual-studio-windows-phone-windows-8-office-365-office-2010-sql-server-2012-azure-and-more
+
+
+•https://devblogs.microsoft.com/aspnet/links-to-asp-net-webapi-blog-posts-and-data-access-blog-posts/
+
+
+•http://blogs.msdn.com/b/bryang/archive/2012/11/05/introduction-to-typescript.aspx
+
+
+•https://www.toptal.com/developers/webdevchecklist
+
+
+•http://www.codeproject.com/Articles/580165/JavaScript-Best-Practices
+
+
+•https://www.techrepublic.com/blog/software-engineer/reverse-engineering-your-net-applications/
+
+
+•http://www.htmldrive.net/
+
+
+•http://borntolearn.mslearn.net/mcsd/#fbid=7CEDYnkKSIF
+
+
+•https://blog.udemy.com/c-sharp-interview-questions/
+
+
+•https://weblogs.asp.net/imranbaloch/quick-asp-net-performance-tips
+
+
+•http://msdn.microsoft.com/en-us/magazine/dn519926.aspx
+
+
+•https://docs.microsoft.com/en-us/learn/#?fbid=vgG6nxj27Pm
+
+
+•http://css-tricks.com/examples/CleanCode/Beautiful-HTML.png
+
+
+•http://www.microsoftvirtualacademy.com/ebooks#?fbid=nSV4arFOb4d
+
+
+•https://www.codeproject.com/Articles/724245/But-How-Do-I-Learn-ASP-NET
+
+
+•http://www.jsoneditoronline.org/
+
+
+•http://www.codemaid.net/
+
+
+•https://www.codeproject.com/Articles/738043/Design-Patterns-in-ASP-NET
+
+
+•http://visualstudioshortcuts.com/2013/
+
+
+•https://devblogs.microsoft.com/dotnet/introducing-the-microsoft-net-framework-repair-tool/
+
+
+•https://www.codeproject.com/Articles/767200/Visual-Studio-Design-Patterns-Add-in-Extension
+
+
+•https://docs.microsoft.com/en-us/archive/msdn-magazine/2014/may/csharp-best-practices-dangers-of-violating-solid-principles-in-csharp
+
+
+•https://quilljs.com/
+
+
+•https://www.codeguru.com/csharp/csharp/writing-c-code-using-solid-principles.htm
+
+
+•https://johnpapa.net/10-angular-tips-from-teched-2014/
+
+
+•https://docs.microsoft.com/en-us/archive/msdn-magazine/2014/may/csharp-best-practices-dangers-of-violating-solid-principles-in-csharp
+
+
+•https://www.codeproject.com/Articles/784998/Introduction-Visual-Studio-Editor-Margin-Extension
+
+
+•https://www.codemag.com/article/1407051 - python
+
+
+•https://www.red-gate.com/simple-talk/sql/database-administration/using-migration-scripts-in-database-deployments/
+
+
+•https://blogs.msmvps.com/deborahk/2014/06/18/javascript-function-terminology/
+
+
+•https://docs.microsoft.com/en-us/archive/blogs/codefx/ -Microsoft All-In-One Code Framework
+
+
+•https://visualstudiomagazine.com/articles/2014/06/01/automating-iis-7.aspx
+
+
+•https://www.hongkiat.com/blog/free-ebooks-for-designers-developers/
+
+
+•http://blogs.msdn.com/b/microsoft_press/archive/2014/07/23/free-ebook-building-cloud-apps-with-microsoft-azure.aspx
+
+
+•https://aspnetboilerplate.com/
+
+
+•https://logstalgia.io/
+
+
+•https://docs.microsoft.com/en-us/archive/msdn-magazine/2014/august/data-points-cool-and-free-tools-for-entity-framework
+
+
+•https://jex.im/regulex/
+
+
+•https://jakearchibald.com/2014/offline-cookbook/
+
+
+•https://photoswipe.com/
+
+
+•https://www.kunal-chowdhury.com/2015/08/windows-10-keyboard-shortcuts.html
+
+
+•https://rob.conery.io/2015/10/05/how-to-learn-a-new-programming-language-while-maintaining-your-day-job-and-still-being-there-for-your-family/
+
+
+•https://www.red-gate.com/simple-talk/blogs/free-ebook-52-tips-tricks-to-boost-net-performance/
+
+
+•https://channel9.msdn.com/coding4fun/blog/Cheating-your-way-to-VS-2015-Shortcuts
+
+
+•https://www.benday.com/2015/11/24/git-cheat-sheet-for-tfs-users/
+
+
+•https://stormpath.com/blog/5-must-have-vs-code-extensions
+
+
+•https://blog.sqlauthority.com/2016/12/06/sql-server-speed-performance-without-code-change/
+
+
+•https://abhijitjana.net/2016/12/27/6-years-of-daily-net-tips/
+
+
+•https://github.com/dotnet/core/blob/master/roadmap.md
+
+
+•https://www.fullstackweekly.com/category/blog/
+
+
+•https://www.infoworld.com/article/3180478/net-framework-or-net-core-when-to-use-which.html
+
+
+•https://www.codeproject.com/Articles/1181050/Secret-Productivity-Tips-for-Visual-Studio
+
+
+•https://dotnet.microsoft.com/learn/dotnet/architecture-guides
+
+
+•https://docs.microsoft.com/en-us/dotnet/framework/performance/performance-tips
+
+
+•https://daedtech.com/freelance-taxes/
+
+
+•https://recaffeinate.co/post/introducing-little-aspnetcore-book/?utm_campaign=dotNET%20Weekly&utm_medium=email&utm_source=week__year_
+
+
+•http://www.cross-platform-blog.com/electron.net/electron.net-musicplayer-app-with-asp.net-core/
+
+
+•https://codingsight.com/tricky-questions-about-c-sharp/
+
+
+•https://blog.elmah.io/net-blogs-to-follow-the-ultimate-list/
+
+
+•https://github.com/gothinkster/realworld
+
+
+•https://www.productivecsharp.com/2017/12/top-10-productive-csharp-videos-2017
+
+
+•https://lachlanbarclay.net/2017/12/deployments-with-zero-downtime-asp-net
+
+
+•https://docs.microsoft.com/en-us/archive/blogs/azurecat/new-ebook-kubernetes-objects-on-microsoft-azure
+
+
+•https://www.microsoft.com/en-us/makecode?rtc=1
+
+
+•https://devfreebooks.github.io/
+
+
+•https://azure.microsoft.com/en-us/campaigns/developer-guide/?wt.mc_id=AID642788_EML_5404731_
+
+
+•https://stackify.com/solid-design-principles/
+
+
+•https://docs.microsoft.com/en-us/archive/blogs/microsoft_press/free-ebook-microsoft-azure-essentials-fundamentals-of-azure
+
+
+•https://github.com/anupavanm/csharp-design-patterns-for-humans/blob/master/README.md
+
+
+•https://completedeveloperpodcast.com/episode-142/
+
+
+•https://blog.elmah.io/best-visual-studio-code-extensions/
+
+
+•https://dotnet.microsoft.com/download/e-book/microservices-architecture/pdf
+
+
+•https://build5nines.com/ebook-serverless-apps-architecture-patterns-and-azure-implementation-by-jeremy-likness/?utm_campaign=dotNET%20Weekly&utm_medium=email&utm_source=week-29_year-2018
+
+
+•https://blog.elmah.io/17-must-have-net-developer-tools-the-essential-list/
+
+
+•https://devblogs.microsoft.com/visualstudio/improving-your-productivity-in-the-visual-studio-editor/
+
+
+•https://completedeveloperpodcast.com/episode-162/
+
+
+•https://docs.microsoft.com/en-us/archive/blogs/uk_faculty_connection/net-tools-amazing-list-of-opensource-net-tools-and-resources
+
+
+•https://code.visualstudio.com/docs/getstarted/tips-and-tricks
+
+
+•https://medium.com/zero-to-code/vuejs-cheat-sheet-part-1-b30f772ed72
+
+
+•https://www.freecodecamp.org/news/the-complete-javascript-handbook-f26b2c71719c
+
+
+•https://neelbhatt.com/2018/11/05/free-e-book-for-azure-tips-and-tricks/
+
+
+•https://code-maze.com/liskov-substitution-principle/
+
+
+•https://kurtsh.com/2019/01/10/download-free-ebook-learn-azure-in-a-month-of-lunches/
+
+
+•https://www.codeproject.com/Articles/1259066/10-Points-to-Secure-Your-ASP-NET-Core-MVC-Applic-2
+
+
+•https://makingloops.com/visualizing-thin-controllers/
+
+
+•https://blog.technodrone.cloud/2019/02/goodbye-docker-and-thanks-for-all-fish.html
+
+
+•https://cpratt.co/async-tips-tricks/
+
+
+•https://codinginfinite.com/best-top-dot-net-core-useful-libraries-open-source/
+
+
+•https://dev.to/lampewebdev/my-web-development-vs-code-settings-theme-extensions-tips-and-tricks-1324
+
+
+•https://thomasardal.com/online-tools-for-net-web-developers/
+
+
+•https://cezarypiatek.github.io/post/effective-mocking/
+
+
+•https://channel9.msdn.com/Shows/Visual-Studio-Toolbox/Debugging-Tips-and-Tricks-Part-1
+
+
+•https://blog.ndepend.com/solid-design-the-single-responsibility-principle-srp/
+
+
+•https://buttercms.com/blog/front-end-performance-optimization-techniques
+
+
+•https://microsoft.github.io/AzureTipsAndTricks
+
+
+•https://techcommunity.microsoft.com/t5/windows-dev-appconsult/devops-for-net-core-net-standard-common-ci-issues-solving/ba-p/806167
+
+
+•https://www.meziantou.net/website-performance-how-i-ve-improved-the-performance-of-this-website.htm
+
+
+•https://www.bennadel.com/blog/3689-rest-and-graphql-are-not-your-only-choices-when-building-an-http-api.htm
+
+
+•https://www.hanselman.com/blog/AnnouncingFreeCNETAndASPNETForBeginnersVideoCoursesAndTutorials.aspx
+
+
+•https://frontendmasters.com/books/front-end-handbook/2019/
+
+
+•https://code-maze.com/differences-between-net-framework-net-core-and-net-standard/
+
+
+•https://devblogs.microsoft.com/visualstudio/ai-assisted-developer-tools/
+
+
+•https://developer.okta.com/blog/2019/11/04/build-net-app-quickly-with-docker/
+
+
+•https://azure.microsoft.com/en-us/blog/azure-machine-learning-ml-for-all-skill-levels/
+
+
+•https://blog.elmah.io/debugging-system-nullreferenceexception-object-reference-not-set-to-an-instance-of-an-object/
+
+
+•https://blog.jetbrains.com/dotnet/2019/11/04/net-annotated-monthly-november-2019/
+
+
+•https://www.syncfusion.com/blogs/post/15-tips-to-increase-your-productivity-in-visual-studio-2019.aspx?utm_campaign=dotnetweekly&utm_medium=email&utm_source=week-49_year-2019
+
+
+•https://www.smashingmagazine.com/2020/01/front-end-performance-checklist-2020-pdf-pages/
+
+
+•https://michaelscodingspot.com/debugging-asp-net-web-request-errors/
+
+
+•https://dev.to/coderbyte/a-javascript-interview-question-asked-at-google-19f1
+
+
+•https://codeartistry.io/5-react-projects-you-need
+
+
+•https://www.codeproject.com/Articles/5258260/Using-Docker-for-Local-SQL-Server-Development
+
+
+•https://www.syncfusion.com/blogs/post/top-10-net-core-libraries-every-web-developers-should-know.aspx
+
+
+•https://www.youtube.com/watch?v=Qzps0VNl-Ps
+
+
+•https://www.hanselman.com/blog/HundredsOfPracticalASPNETCoreSamplesToLearnTheFundamentals.aspx
+
+
+•https://build5nines.com/github-cli-gh-cheat-sheet/
+
+
+•https://docs.microsoft.com/en-us/learn/modules/principles-cloud-computing
+
+
+•https://www.talkingdotnet.com/how-to-run-locally-build-docker-images-with-kubernetes
+
+
+•
+
+
+
+
+
+
+
+
+
+
+
+•
