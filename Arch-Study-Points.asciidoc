@@ -1,0 +1,805 @@
+Arch Study Points
+
+
+Friday, October 21, 2016
+
+1:04 PM
+
+
+F unctionality
+
+U sability
+
+R eliability
+
+P erformance
+
+S upportability
+
++ Design, Implementation, Interface, Physical
+
+ 
+
+ 
+
+Various layers and components within a system
+
+ 
+
+Presentation Layer
+
+Business Layer
+
+Data Layer
+
+Service Layer
+
+ 
+
+Presentation Components
+
+Business Components
+
+Business Entities
+
+Workflow Components
+
+Data Components
+
+ 
+
+Layers describe the logical groupings of the functionality and components in an application; 
+
+Tiers describe the physical distribution of the functionality and components on separate servers, computers, networks, or remote locations
+
+ 
+
+Design steps of layered arch
+
+- Choose your layering strategy
+
+- Determine the layers you require
+
+- Decide how to distribute layers and components
+
+- Determine if you need to collapse layers
+
+- Determine rules for interaction between layers
+
+- Identify cross cutting concerns
+
+- Define interfaces between layers
+
+- Choose your deployment strategy
+
+- Choose communication protocols
+
+ 
+
+At a high level, an application is comprised of components such as presentation, services, business, data layers and cross cutting components
+
+Design components should be highly cohesive
+
+ 
+
+While designing components, follow the general design guidelines like open/closed, liskov substitution, interface segregation and dependency inversion principle
+
+ 
+
+
+
+Key design consideration to determine
+
+- Application type - Desktop, web, mobile application
+
+- Deployment strategy - N-Tier, 3-Tier, Client/Server
+
+- Appropriate technologies - Microsoft Technologies
+
+- Quality attributes - Security, Performance, Manageability, Usability, Scalability, Availability
+
+- Cross cutting concerns
+
+- Instrumentation and logging
+
+- Authentication
+
+- Authorization
+
+- Exception Management
+
+- Communcation
+
+- Caching
+
+ 
+
+Cross cutting concerns:        
+
+Dependency Injection pattern allows us to easily change the crosscutting components, without requiring recompilation and redeployment of the application
+
+Log files may be required for legal proceedings to prove wrongdoing.
+
+ 
+
+For in-memory cache, cache data that is in ready to use format. 
+
+Implement a mechanism to handle cache failures 
+
+ 
+
+Do not bubble up exceptions to next layers. 
+
+Design an appropriate logging and notification strategy for critical errors 
+
+ 
+
+Architecture Styles
+
+Category                 Architecture styles
+
+Communication         Service-Oriented Architecture (SOA), Message Bus
+
+Deployment                  Client/Server, N-Tier, 3-Tier
+
+Domain                  Domain Driven Design
+
+Structure                  Component-Based, Object-Oriented, Layered Architecture
+
+ 
+
+ 
+
+Common technique to design
+
+1. Identifying arch objectives
+
+2. Identify key scenarios
+
+3. Create application overview
+
+4. Identify key issues
+
+5. Define candidate solutions
+
+ 
+
+ 
+
+Deployment:
+
+Identify deployment constraints - design phase
+
+n/w and infra team 
+
+Simple Intranet app - Non distributed deplyment
+
+Complex - Distributed deplyment - optimize scalability and maintainability, reduces performance
+
+ 
+
+the presentation layer on the client or on the Web server
+
+the service, business, and data layers on the application server; 
+
+and the database on its own server. 
+
+ 
+
+Various distributed deployment patterns are 
+
+Client-Server deployment - Client, Web/App/Data server
+
+N-Tier Deployment - (2T - Client, DB tier), (3T - Client, Web/App, DB tier), (4T - Client, Web, App(business logic), DB tier)
+
+Web Application Deployment
+
+Rich Internet Application Deployment
+
+Rich Client Application Deployment
+
+ 
+
+Performance patterns:
+
+When considering a high performance deployment, you can scale up or scale out
+
+Scaling up - entails improvements to the hardware on which you are already running. 
+
+Scaling out - entails distributing your application across multiple physical servers to distribute the load. When planning to use a scale out strategy, you will generally make use of a load balancing strategy. This is usually referred to as a load-balanced cluster or, in the case of Web servers, a Web farm. 
+
+ 
+
+Reliability Patterns:
+
+The most common approach to improving the reliability of your deployment is to use a failover cluster to ensure the availability of your application, even if a server fails. Active/Passive
+
+ 
+
+Security Patterns:
+
+The impersonation/delegation approach is a good solution when you must flow the context of the original caller to downstream layers or components in your application. 
+
+The trusted subsystem approach is a good solution when you want to handle authentication and authorization in upstream components and access a downstream resource with a single trusted identity.
+
+ 
+
+ 
+
+Documenting Arch:
+
+Documentation should be written from the point of view of the reader and not of the writer
+
+Software architecture is represented using operational and functional views
+
+Keep it current is a rule for sound documentation
+
+system context, arch overview, functional arch are the architectural artifacts required to document software development project
+
+Congizant's N view - the architectural description models
+
+siemens 4 views that are needed to represent s/w architecture - Conceptual, Module Intercoonection, Execution, Code
+
+UML diagrams used to represent Logical view - Class/object
+
+Logical, Development, Process, Phyical view - 4
+
+Usecase view, System context view, 
+
+Mark what you don’t yet know with “to be determined” rather than leaving it blank. 
+
+installation units,nodes,networks - Identify the concepts described using physical view in 4+1
+
+Usecase view is +1 in 4+1 views
+
+system context view is used to represent the system at a very high level
+
+RUPs 4+1 view is used to address functional and non functional requirements.
+
+ 
+
+ 
+
+Quality Attributes
+
+Maintainability - Maintainability is the ability of the system to undergo changes with a degree of ease. These changes could impact components, services, features, and interfaces when adding or changing the functionality, fixing errors, and meeting new business requirements.
+
+Conceptual Integrity - Tightly coupled
+
+Manageability - Manageability defines how easy it is for system administrators to manage the application, usually through sufficient and useful instrumentation exposed for use in monitoring systems and for debugging and performance tuning
+
+Performance - performance
+
+ 
+
+Design Qualities:
+
+l Conceptual Integrity
+
+l Maintainability
+
+l Reusability
+
+ 
+
+Run-time Qualities:
+
+1 Availability
+
+l Interoperability
+
+l Manageability
+
+l Performance
+
+l Reliability
+
+l Scalability
+
+l Security
+
+ 
+
+System Qualities:
+
+l Supportability
+
+l Testability
+
+ 
+
+User Qualities:
+
+l User Experience / Usability
+
+ 
+
+ 
+
+ 
+
+ 
+
+F unctionality
+
+U sability
+
+R eliability
+
+P erformance
+
+S upportability
+
++ Design, Implementation, Interface, Physical
+
+ 
+
+ 
+
+Various layers and components within a system
+
+ 
+
+Presentation Layer
+
+Business Layer
+
+Data Layer
+
+Service Layer
+
+ 
+
+Presentation Components
+
+Business Components
+
+Business Entities
+
+Workflow Components
+
+Data Components
+
+ 
+
+Layers describe the logical groupings of the functionality and components in an application; 
+
+Tiers describe the physical distribution of the functionality and components on separate servers, computers, networks, or remote locations
+
+ 
+
+Design steps of layered arch
+
+- Choose your layering strategy
+
+- Determine the layers you require
+
+- Decide how to distribute layers and components
+
+- Determine if you need to collapse layers
+
+- Determine rules for interaction between layers
+
+- Identify cross cutting concerns
+
+- Define interfaces between layers
+
+- Choose your deployment strategy
+
+- Choose communication protocols
+
+ 
+
+At a high level, an application is comprised of components such as presentation, services, business, data layers and cross cutting components
+
+Design components should be highly cohesive
+
+ 
+
+While designing components, follow the general design guidelines like open/closed, liskov substitution, interface segregation and dependency inversion principle
+
+ 
+
+
+
+Key design consideration to determine
+
+- Application type - Desktop, web, mobile application
+
+- Deployment strategy - N-Tier, 3-Tier, Client/Server
+
+- Appropriate technologies - Microsoft Technologies
+
+- Quality attributes - Security, Performance, Manageability, Usability, Scalability, Availability
+
+- Cross cutting concerns
+
+- Instrumentation and logging
+
+- Authentication
+
+- Authorization
+
+- Exception Management
+
+- Communcation
+
+- Caching
+
+ 
+
+Cross cutting concerns:        
+
+Dependency Injection pattern allows us to easily change the crosscutting components, without requiring recompilation and redeployment of the application
+
+Log files may be required for legal proceedings to prove wrongdoing.
+
+ 
+
+For in-memory cache, cache data that is in ready to use format. 
+
+Implement a mechanism to handle cache failures 
+
+ 
+
+Do not bubble up exceptions to next layers. 
+
+Design an appropriate logging and notification strategy for critical errors 
+
+ 
+
+Architecture Styles
+
+Category                 Architecture styles
+
+Communication         Service-Oriented Architecture (SOA), Message Bus
+
+Deployment                  Client/Server, N-Tier, 3-Tier
+
+Domain                  Domain Driven Design
+
+Structure                  Component-Based, Object-Oriented, Layered Architecture
+
+ 
+
+ 
+
+Common technique to design
+
+1. Identifying arch objectives
+
+2. Identify key scenarios
+
+3. Create application overview
+
+4. Identify key issues
+
+5. Define candidate solutions
+
+ 
+
+ 
+
+Deployment:
+
+Identify deployment constraints - design phase
+
+n/w and infra team 
+
+Simple Intranet app - Non distributed deplyment
+
+Complex - Distributed deplyment - optimize scalability and maintainability, reduces performance
+
+ 
+
+the presentation layer on the client or on the Web server
+
+the service, business, and data layers on the application server; 
+
+and the database on its own server. 
+
+ 
+
+Various distributed deployment patterns are 
+
+Client-Server deployment - Client, Web/App/Data server
+
+N-Tier Deployment - (2T - Client, DB tier), (3T - Client, Web/App, DB tier), (4T - Client, Web, App(business logic), DB tier)
+
+Web Application Deployment
+
+Rich Internet Application Deployment
+
+Rich Client Application Deployment
+
+ 
+
+Performance patterns:
+
+When considering a high performance deployment, you can scale up or scale out
+
+Scaling up - entails improvements to the hardware on which you are already running. 
+
+Scaling out - entails distributing your application across multiple physical servers to distribute the load. When planning to use a scale out strategy, you will generally make use of a load balancing strategy. This is usually referred to as a load-balanced cluster or, in the case of Web servers, a Web farm. 
+
+ 
+
+Reliability Patterns:
+
+The most common approach to improving the reliability of your deployment is to use a failover cluster to ensure the availability of your application, even if a server fails. Active/Passive
+
+ 
+
+Security Patterns:
+
+The impersonation/delegation approach is a good solution when you must flow the context of the original caller to downstream layers or components in your application. 
+
+The trusted subsystem approach is a good solution when you want to handle authentication and authorization in upstream components and access a downstream resource with a single trusted identity.
+
+ 
+
+ 
+
+Documenting Arch:
+
+Documentation should be written from the point of view of the reader and not of the writer
+
+Software architecture is represented using operational and functional views
+
+Keep it current is a rule for sound documentation
+
+system context, arch overview, functional arch are the architectural artifacts required to document software development project
+
+Congizant's N view - the architectural description models
+
+siemens 4 views that are needed to represent s/w architecture - Conceptual, Module Intercoonection, Execution, Code
+
+UML diagrams used to represent Logical view - Class/object
+
+Logical, Development, Process, Phyical view - 4
+
+Usecase view, System context view, 
+
+Mark what you don’t yet know with “to be determined” rather than leaving it blank. 
+
+installation units,nodes,networks - Identify the concepts described using physical view in 4+1
+
+Usecase view is +1 in 4+1 views
+
+system context view is used to represent the system at a very high level
+
+RUPs 4+1 view is used to address functional and non functional requirements.
+
+ 
+
+ 
+
+Quality Attributes
+
+Maintainability - Maintainability is the ability of the system to undergo changes with a degree of ease. These changes could impact components, services, features, and interfaces when adding or changing the functionality, fixing errors, and meeting new business requirements.
+
+Conceptual Integrity - Tightly coupled
+
+Manageability - Manageability defines how easy it is for system administrators to manage the application, usually through sufficient and useful instrumentation exposed for use in monitoring systems and for debugging and performance tuning
+
+Performance - performance
+
+ 
+
+Design Qualities:
+
+- Conceptual Integrity
+
+- Maintainability
+
+- Reusability
+
+ 
+
+Run-time Qualities:
+
+- Availability
+
+- Interoperability
+
+- Manageability
+
+- Performance
+
+- Reliability
+
+- Scalability
+
+- Security
+
+ 
+
+System Qualities:
+
+- Supportability
+
+- Testability
+
+ 
+
+User Qualities:
+
+- User Experience / Usability
+
+ 
+
+ 
+
+ 
+
+Questions:
+
+Conceptual, Contextual, Logical
+
+ADM
+
+Scale up and scale out
+
+Manageability
+
+Maintainability
+
+Reusability
+
+Communication
+
+Interoperability
+
+FURP + - what + stands for
+
+Logical diagram is given. Identify the specific layers in that diagram (more than 3 questions)
+
+ 
+
+ 
+
+ 
+
+The Single Responsibility Principle states that our classes should have only one reason to change or in other words, it should have only one responsibility.
+
+ 
+
+
+"""
+ 
+ 
+Single Responsibility Principle
+ 
+ 
+“…You had one job” — Loki to Skurge in Thor: Ragnarok
+ 
+ 
+A class should have only one job. 
+ 
+ 
+If a class has more than one responsibility, it becomes coupled. 
+ 
+ 
+A change to one responsibility results to modification of the other responsibility.
+ 
+ 
+"""
+ 
+
+ 
+
+
+"""
+ 
+ 
+Open-Closed Principle
+ 
+ 
+Software entities(Classes, modules, functions) should be open for extension, not modification.
+ 
+ 
+"""
+ 
+
+ 
+
+
+"""
+ 
+ 
+Liskov Substitution Principle
+ 
+ 
+A sub-class must be substitutable for its super-class.
+ 
+ 
+The aim of this principle is to ascertain that a sub-class can assume the place of its super-class without errors. 
+ 
+ 
+If the code finds itself checking the type of class then, it must have violated this principle.
+ 
+  
+ 
+Let’s use our Animal example.
+ 
+ 
+"""
+ 
+
+ 
+
+
+"""
+ 
+ 
+Interface Segregation Principle
+ 
+ 
+Make fine grained interfaces that are client specific
+ 
+ 
+Clients should not be forced to depend upon interfaces that they do not use.
+ 
+ 
+This principle deals with the disadvantages of implementing big interfaces.
+ 
+  
+ 
+Let’s look at the below IShape interface:
+ 
+ 
+"""
+ 
+
+"""
+ 
+ 
+Dependency Inversion Principle
+ 
+ 
+Dependency should be on abstractions not concretions
+ 
+ 
+A. High-level modules should not depend upon low-level modules. Both should depend upon abstractions.
+ 
+ 
+B. Abstractions should not depend on details. Details should depend upon abstractions.
+ 
+  
+ 
+There comes a point in software development where our app will be largely composed of modules. 
+ 
+ 
+When this happens, we have to clear things up by using dependency injection. 
+ 
+ 
+High-level components depending on low-level components to function.
+ 
+ 
+"""
+ 
+
+ 
+
+ 
+
+https://techcommunity.microsoft.com/t5/apps-on-azure/learn-how-you-can-manage-configuration-in-asp-net/ba-p/2033895
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+Created with Microsoft OneNote 2016.
