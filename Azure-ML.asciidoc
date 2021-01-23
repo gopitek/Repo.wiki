@@ -1,0 +1,281 @@
+Built on the Microsoft Azure cloud platform, Azure Machine Learning enables you to manage:
+
+•Scalable on-demand compute for machine learning workloads.
+•Data storage and connectivity to ingest data from a wide range sources.
+•Machine learning workflow orchestration to automate model training, deployment, and management processes.
+•Model registration and management, so you can track multiple versions of models and the data on which they were trained.
+•Metrics and monitoring for training experiments, datasets, and published services.
+•Model deployment for real-time and batch inferencing.
+
+Azure Machine Learning workspaces
+
+A workspace is a context for the experiments, data, compute targets, and other assets associated with a machine learning workload.
+
+
+
+
+The assets in a workspace include:
+
+•Compute targets for development, training, and deployment.
+•Data for experimentation and model training.
+•Notebooks containing shared code and documentation.
+•Experiments, including run history with logged metrics and outputs.
+•Pipelines that define orchestrated multi-step processes.
+•Models that you have trained.
+
+The Azure resources created alongside a workspace include:
+•A storage account - used to store files used by the workspace as well as data for experiments and model training.
+•An Application Insights instance, used to monitor predictive services in the workspace.
+•An Azure Key Vault instance, used to manage secrets such as authentication keys and credentials used by the workspace.
+•A container registry, created as-needed to manage containers for deployed models.
+
+Azure Machine Learning studio is a web-based tool for managing an Azure Machine Learning workspace. It enables you to create, manage, and view all of the assets in your workspace and provides the following graphical tools:
+•Designer: A drag and drop interface for "no code" machine learning model development.
+•Automated Machine Learning: A wizard interface that enables you to train a model using a combination of algorithms and data preprocessing techniques to find the best model for your data.
+
+ https://ml.azure.com 
+
+
+
+
+Azure Machine Learning SDK: Azure Machine Learning provides software development kits (SDKs) for Python and R, which you can use to create, manage, and use assets in an Azure Machine Learning workspace
+
+
+
+
+The Azure command-line interface (CLI) is a cross-platform command-line tool for managing Azure resources. 
+
+
+
+
+The Azure Machine Learning Extension for Visual Studio Code provides a graphical interface for working with assets in an Azure Machine Learning workspace
+
+
+
+
+In Azure Machine Learning, an experiment is a named process, usually the running of a script or a pipeline, that can generate metrics and outputs and be tracked in the Azure Machine Learning workspace. An experiment can be run multiple times, with different data, code, or settings; and Azure Machine Learning tracks each run, enabling you to view run history and compare results for each run.
+
+---
+
+
+
+
+•Use an Estimator to run a model training script as an Azure Machine Learning experiment.
+
+encapsulates a run configuration and a script configuration in a single object
+
+•Create reusable, parameterized training scripts.
+
+•Register models, including metadata such as performance metrics.
+
+---
+
+
+
+
+•Create and use datastores in an Azure Machine Learning workspace.
+
+•Create and use datasets in an Azure Machine Learning workspace
+
+Use a dataset to train a model
+
+
+In Azure Machine Learning, datastores are abstractions for cloud data sources
+
+Datasets are versioned packaged data objects that can be easily consumed in experiments and pipelines. Types: Tabular, File
+
+---
+
+
+
+
+•Work with environments
+
+•Work with compute targets
+
+
+In general, Azure Machine Learning handles environment creation and package installation for you - usually through the creation of Docker containers. You can specify the Conda or pip packages you need, and have Azure Machine Learning create an environment for the experiment.
+
+
+
+
+In Azure Machine Learning, Compute Targets are physical or virtual computers on which experiments are run
+
+One of the core benefits of cloud computing is the ability to manage costs by paying only for what you use. 
+
+---
+
+
+
+
+Orchestrating machine learning training with pipelines is a key element of DevOps for machine learning
+
+
+•Create Pipeline steps
+
+•Pass data between steps
+
+•Publish and run a pipeline
+
+•Schedule a pipeline
+
+
+
+
+In Azure Machine Learning, a pipeline is a workflow of machine learning tasks in which each task is implemented as a step.
+
+Steps can be arranged sequentially or in parallel, enabling you to build sophisticated flow logic to orchestrate machine learning operations. 
+
+
+
+
+•Create an Azure Machine Learning pipeline.
+•Publish a pipeline as a REST service.
+•Schedule a pipeline
+•---
+
+register and deploy ML models with the Azure Machine Learning service
+
+•Deploy a model as a real-time inferencing service.
+
+•Consume a real-time inferencing service.
+
+•Troubleshoot service deployment
+
+
+In machine learning, inferencing refers to the use of a trained model to predict labels for new data on which the model has not been trained
+•
+•Train and register a model.
+•Deploy the model as a real-time service.
+•Consume the deployed service
+
+---
+
+
+
+
+In many production scenarios, long-running tasks that operate on large volumes of data are performed as batch operations. In machine learning, batch inferencing is used to apply a predictive model to multiple cases asynchronously - usually writing the results to a file or database.
+
+
+
+
+•Publish batch inference pipeline for a trained model.
+
+•Use a batch inference pipeline to generate predictions.
+
+
+
+•Create a batch inferencing pipeline.
+•Publish the pipeline as a REST service.
+•Run the pipeline through its REST endpoint.
+
+---
+
+
+
+
+use Azure Machine Learning hyperparameter tuning experiments to optimize model performance
+
+
+
+
+Hyperparameter tuning is accomplished by training the multiple models, using the same algorithm and training data but different hyperparameter values
+
+
+
+
+The set of hyperparameter values tried during hyperparameter tuning is known as the search space. The definition of the range of possible values that can be chosen depends on the type of hyperparameter
+
+
+
+
+In Azure Machine Learning, you can tune hyperparameters by running a hyperdrive experiment
+
+---
+
+
+
+
+•Use Azure Machine Learning's automated machine learning capabilities to determine the best performing algorithm for your data.
+
+•Use automated machine learning to preprocess data for training.
+
+•Run an automated machine learning experiment.
+
+
+
+
+types of machine learning task:
+•Classification
+•Regression
+•Time Series Forecasting
+
+
+
+
+Azure Machine Learning includes support for numerous commonly used algorithms for these tasks, including:
+
+Classification Algorithms
+•Logistic Regression
+•Light Gradient Boosting Machine (GBM)
+•Decision Tree
+•Random Forest
+•Naive Bayes
+•Linear Support Vector Machine (SVM)
+•XGBoost
+•Deep Neural Network (DNN) Classifier
+•Others...
+
+Regression Algorithms
+•Linear Regression
+•Light Gradient Boosting Machine (GBM)
+•Decision Tree
+•Random Forest
+•Elastic Net
+•LARS Lasso
+•XGBoost
+•Others...
+
+Forecasting Algorithms
+•Linear Regression
+•Light Gradient Boosting Machine (GBM)
+•Decision Tree
+•Random Forest
+•Elastic Net
+•LARS Lasso
+•XGBoost
+•Others...
+
+---
+
+
+
+
+•Interpret global and local feature importance.
+•Use an explainer to interpret a model.
+•Create model explanations in a training experiment.
+•Visualize model explanations.
+•---
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
