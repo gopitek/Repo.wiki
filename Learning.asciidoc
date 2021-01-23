@@ -1,0 +1,150 @@
+Cloud Compting
+
+•It's the delivery of computing services over the internet, which is otherwise known as the cloud. These services include servers, storage, databases, networking, software, analytics, and intelligence.
+
+
+•Migrating apps and data to cloud
+
+
+•Save company time and money
+
+
+•Benefits
+
+
+◦High availability
+
+
+◦Scalability
+
+
+
+◦Elasticity - autoscaling
+
+
+◦Agility
+
+
+◦Geo-distribution
+
+
+◦Disaster recovery
+
+
+•Consumption based model - pay only for what used
+
+
+•Hybrid configuration - On premise and cloud
+
+
+•IaaS
+
+
+◦managing physical server/virtual machines
+
+
+◦os maintenance and network config managed by dev
+
+
+◦Servers & storage + Networking Firewall/Security + Data center
+
+
+•PaaS
+
+
+◦managing hosting environment(VM+OS+Network)/Azure app services - devs focus on app development and just deploy the app 
+
+
+◦(Servers & storage + Networking Firewall/Security + Data center) + OS + Dev Tools, DB management, Business Analytics
+
+
+•SaaS
+
+
+◦manages all aspects of env(VM+OS+Network+DataStorage) - Eg. Microsoft O365
+
+
+◦((Servers & storage + Networking Firewall/Security + Data center) + OS + Dev Tools, DB management, Business Analytics) + Hosted apps
+
+
+•https://docs.microsoft.com/en-us/learn/modules/azure-fundamentals/intro-to-azure-fundamentals/media/iaas-paas-saas-expanded.png#lightbox
+
+
+•https://docs.microsoft.com/en-us/learn/azure-fundamentals/intro-to-azure-fundamentals/media/shared-responsibility.png
+
+
+
+
+
+•
+
+
+
+•Serverless computing
+
+
+◦like PaaS
+
+
+◦event driven only using resource when a specific function or trigger occurs
+
+
+•Types
+
+
+◦Public 
+
+
+◦Private
+
+
+◦Hybrid
+
+
+•Azure
+
+
+◦set of cloud services offer companies
+
+
+•Azure portal
+
+
+•Azure marketplace
+
+
+•Azure services
+
+◦Compute - VM, Functions 
+
+◦Networking - VN, Load balancer, Firewall
+◦Storage - Blob, File, Queue, Table
+◦Mobile- 
+◦Databases - Cosmos DB, SQL
+◦Web - App Services, API, SignalR
+◦Internet of Things (IoT)
+◦Big data
+◦AI - ML services, ML studio
+◦DevOps
+•App Service
+◦App Service is an HTTP-based service that enables you to build and host many types of web-based solutions without managing infrastructure
+
+
+
+
+
+AI: creation of software that imitates human behaviors and capabilities
+•ML - "teach" a computer model to make prediction and draw conclusions from data.
+◦data
+◦train ML models
+◦predict
+•Anomaly Detection - capability to automatically detect errors or unusual activity in a system
+•Computer Vision - capability of software to interpret the world visually through cameras, video, and images
+•NLP - capability for a computer to interpret written or spoken language, and respond in kind.
+•Conversational AI - capability of a software "agent" to participate in a conversation
+
+Azure ML
+•cloud based platform for creating, managing and publishing ML models
+
+
+This feature enables non-experts to quickly create an effective machine learning model from data
