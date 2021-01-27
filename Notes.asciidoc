@@ -1,0 +1,36 @@
+01/23/2020
+
+Messaging Commands & Events Explained!
+https://codeopinion.com/messaging-commands-events-explained/?utm_source=feedly&utm_medium=rss&utm_campaign=messaging-commands-events-explained
+
+Preview: The SQLite Llibrary as a .NET assembly
+https://ericsink.com/entries/sqlite_llama_preview.html
+
+Introducing Textrude - using Scriban to generate code from data
+https://neil-macmullen.medium.com/introducing-textrude-using-scriban-to-generate-code-from-data-dad38b280076
+
+MSIX Labs for Developers are now available!   
+https://github.com/microsoft/MSIX-Labs/tree/master/DeveloperLabs
+
+react-book 
+https://github.com/softchris/react-book
+
+Diagnostics improvements in .NET 5
+https://devblogs.microsoft.com/dotnet/diagnostics-improvements-in-net-5/
+https://github.com/dotnet/diagnostics
+
+dotnet-monitor is a command line tool that makes it easier to get access to diagnostics information in a dotnet process
+https://channel9.msdn.com/Shows/On-NET/Inspecting-application-metrics-with-dotnet-monitor
+
+Create Azure Function
+https://dev.to/sumitkharche/how-to-easily-create-azure-functions-using-azure-portal-5ghd
+https://dev.to/sumitkharche/how-to-create-and-publish-azure-function-from-visual-studio-2cdc
+
+Tools we use - 2020 edition 
+https://www.cyotek.com/blog/tools-we-use-2020-edition
+
+Interview Questions
+https://www.onlineinterviewquestions.com/
+
+Get to Know MEAN Stack Series' Articles 
+https://dev.to/farhatsharifh/series/10723
