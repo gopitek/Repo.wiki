@@ -1,0 +1,38 @@
+Design patterns are solutions to recurring problems; guidelines on how to tackle certain problems
+
+Types of Design Patterns
+•Creational
+•Structural
+•Behavioral
+
+Creational Design Patterns
+
+•Simple Factory
+•Factory Method
+•Abstract Factory
+•Builder
+•Prototype
+•Singleton
+
+Structural Design Patterns
+
+•Adapter
+•Bridge
+•Composite
+•Decorator
+•Facade
+•Flyweight
+•Proxy
+
+Behavioral Design Patterns
+
+•Chain of Responsibility
+•Command
+•Iterator
+•Mediator
+•Memento
+•Observer
+•Visitor
+•Strategy
+•State
+•Template Method
