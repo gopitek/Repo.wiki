@@ -16,6 +16,8 @@ Simple factory simply generates an instance for client without exposing any inst
 •Prototype
 •Singleton
 
+
+
 Structural Design Patterns
 
 •Adapter
